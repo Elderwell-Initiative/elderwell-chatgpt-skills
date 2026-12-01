@@ -1,0 +1,482 @@
+{
+  "snapshot_date": "2026-12-02",
+  "source": "Private distribution snapshot for the seven-skill release catalogue.",
+  "files": [
+    {
+      "path": "skills/elderwell-agora/README.md",
+      "sha256": "54302001c5340f29e58b65648b8c8be257fea470ea9d215e851f5124073b26cf"
+    },
+    {
+      "path": "skills/elderwell-agora/SKILL.md",
+      "sha256": "9308649c637d68cc5d245da703609ad17dcf9f940f2484c1ba1edcaeb1b107ec"
+    },
+    {
+      "path": "skills/elderwell-agora/agents/openai.yaml",
+      "sha256": "68025ececa7438ddf3c0abebb933e769b0efe660dd09ab1e32d00d0908143544"
+    },
+    {
+      "path": "skills/elderwell-agora/assets/stacked-stones.svg",
+      "sha256": "7f919d99b58abbbcd4c7c6e70bab338f123557005052d5be8362d0435b1086db"
+    },
+    {
+      "path": "skills/elderwell-agora/references/boundaries-and-records.md",
+      "sha256": "a809d69ce873dabf7a2e620654d86b02e23429714688aa55207c7fcaa1e674d6"
+    },
+    {
+      "path": "skills/elderwell-agora/references/civic-scenarios-sourcebook.md",
+      "sha256": "a0b0a6ded6cf890c480c13727c70a03964134381911d07d8db9de9f0d4be5922"
+    },
+    {
+      "path": "skills/elderwell-agora/references/concepts-sourcebook.md",
+      "sha256": "9e55d084e0a28c4c26fc7167f92aff639e554a7b805a2d0b4f99bb481949ca8b"
+    },
+    {
+      "path": "skills/elderwell-agora/references/economics-sourcebook.md",
+      "sha256": "45283bd5de60ba22fafaef0b68401adec024cb69fbb276e5208ccc0d60850c1d"
+    },
+    {
+      "path": "skills/elderwell-agora/references/encounter-paths.md",
+      "sha256": "500b68f1802f1d68bea42fa01fc1be4c53d4038fb5df4b89ac22f63edfe1641e"
+    },
+    {
+      "path": "skills/elderwell-agora/references/hidden-sourcebook.md",
+      "sha256": "08593d7fdc1b0cf5d974158354891925786e525ddd0f4923f4dce6275744ceae"
+    },
+    {
+      "path": "skills/elderwell-agora/references/history-sourcebook.md",
+      "sha256": "d3df3939c4e6da50056683433dfb46ceb77f65a951f3e5542010621ccf78d0fc"
+    },
+    {
+      "path": "skills/elderwell-agora/references/ideas-sourcebook.md",
+      "sha256": "f8b75db0ec490c429ab1f7d535ac3311eafccd25b37f0d99c1634304ea9bfe29"
+    },
+    {
+      "path": "skills/elderwell-agora/references/integration.md",
+      "sha256": "3339208f8d2022f3249f70e1479bdff042b6e8518676c5f714c319587c21df11"
+    },
+    {
+      "path": "skills/elderwell-agora/references/living-traditions.md",
+      "sha256": "1eea731cc747ec461e1b670fd83202b553296c09908b8d2156f69720b6602c6a"
+    },
+    {
+      "path": "skills/elderwell-agora/references/mixed-judgement.md",
+      "sha256": "a9012ff0572f58299debadfff4cfca8d9e7799df6be82f7062cc1a87677cff57"
+    },
+    {
+      "path": "skills/elderwell-agora/references/philosophers-sourcebook.md",
+      "sha256": "96b9a6beb5135d5103ca867995b5ae93bff8815ff1df2ade167b778678653564"
+    },
+    {
+      "path": "skills/elderwell-agora/references/politics-sourcebook.md",
+      "sha256": "7c69a1acf21aef7f6398cb2810243cd690eccf90e5afbf92cc8371c2153c6b2b"
+    },
+    {
+      "path": "skills/elderwell-agora/references/practice.md",
+      "sha256": "11fda1694ad3d32903ef1691679d36fbf47efef7ec9df7d4058f19c25dfe5555"
+    },
+    {
+      "path": "skills/elderwell-agora/references/public-judgement.md",
+      "sha256": "5e1e47ce780b7d4a9d3a4f7f92200c453b266e90819e1aa2d6a3570f1ac30b64"
+    },
+    {
+      "path": "skills/elderwell-agora/references/resource-guide.md",
+      "sha256": "4cbcbe6cec816bf5b0d79af833397a4c6830ec15671f072eff8e6f683a705797"
+    },
+    {
+      "path": "skills/elderwell-agora/references/sequences-sourcebook.md",
+      "sha256": "18f7baae0b3ef8a2206afb0e8a4eb7cdb3b8dd28349a5bfbd0cd9ddfc115dbfc"
+    },
+    {
+      "path": "skills/elderwell-agora/references/stories-sourcebook.md",
+      "sha256": "ab9c91a13fa49dbb55999189f6345d85064bccf78f39396b4c69455e9427e63b"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/README.md",
+      "sha256": "a0c06eba25b8810441d187c3186671d258e97ef27bd567c5af266e9fae661931"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/SKILL.md",
+      "sha256": "57415fbdd987ff37d78a8b5eced93124ac8cf3f8aec835d8e9d88d23f0cb6d39"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/agents/openai.yaml",
+      "sha256": "4bde85a1827581ff31126d0a51958648ca735e9a7b5f4a2daacc4669205b6d79"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/assets/case-record-template.md",
+      "sha256": "fb6e51223b067deaa3c89774747072591869b472d4e930c566bb526edc4cd4ad"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/assets/stacked-stones.svg",
+      "sha256": "7f919d99b58abbbcd4c7c6e70bab338f123557005052d5be8362d0435b1086db"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/assessment-architecture.md",
+      "sha256": "c86fb64ddd589659ac7b5c093f8fbdbaeb8e5c55d43b8890971a7268562253d3"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/assessment-domains.md",
+      "sha256": "90a5fcf5eed37b2962e563a75de4f4cf1c6fc03977f91eb68e214597b308fb6e"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/assessment-judgement.md",
+      "sha256": "c35c39507de2193911f8b2f5e2d6c8a391b669c325bb8b3ab14411e4da99d6b5"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/case-construction.md",
+      "sha256": "57d45bea1f47ca67ced7b0da45b6fd14405da476cd287dd4b345e78d40b7fc6b"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/case-record.md",
+      "sha256": "d9b2b93fc0caacdb3763384d757ec279c297c3bf7da2d9ec1f1ad994570d8301"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/case-shaping.md",
+      "sha256": "fe75596a3bcad67a2ed66207b466631b5de1c1ca1ee2bd2db8d9a8160cbdee8a"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/continuity-and-disclosure.md",
+      "sha256": "d3f3f803189104c78e690e9f67d8249e444d2c457ab624633169fcef9d633997"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/couples-practice.md",
+      "sha256": "efb71f44fda22279ae5c9051302498584863c3a4c15dca69dbd273960359e5b8"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/first-debrief.md",
+      "sha256": "0848d0de11ce6f2f8bdc6e02bcee163d2b489619874bcc7f1a017c0c893adcc9"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/focused-reviews.md",
+      "sha256": "0b5eb80c47e8bf9c9cb6c9ca555db9ba0dcc0b702793613bcf8691114551a51f"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/historical-harm.md",
+      "sha256": "a1b6320f685297cba272542a9333469142312b7bc1c975b0ba852a55e2edd96f"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/judgement-inquiry-and-growth.md",
+      "sha256": "55c98d7a019553b061140a313621d7d22a991e26cf468829f6852bd58b1e7e48"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/level-principles.md",
+      "sha256": "88c3de93a061e130dc4cf2368c1d7132c6705097f2ef02ed09a726096c5d82b9"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/levels-and-advanced-calibration.md",
+      "sha256": "79447c46c5706545dde2d8c3e0cca24a3d86fb0d15dd27d71f54bb5ae53e8319"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/longitudinal-review.md",
+      "sha256": "d4dbec760b8ed0c40be4aefd17a04ebe0b22c8001afd824d6c8d78b99728d2f9"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/meaning-and-interpretation.md",
+      "sha256": "85851e242fe1340f540b36dd14314da62935b9e7ed1d3c4f080100fd48c5c31a"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/modality-principles.md",
+      "sha256": "0fe780bb70088322294cc92a0d0f102b3a3102a6326ae68df891788a30c04efb"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/modality-review.md",
+      "sha256": "c4e657bd5e06789de92a53f786383e3ba44c9ac18c1814014a8d69e0a9d6b3b5"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/modality-simulation.md",
+      "sha256": "b8b285c8d13e2d41b66b73f8715d30dd9432ea3bcd5bbe91108306502c85e52d"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/operating-contract.md",
+      "sha256": "5e7e42ee11f045faa3be50218f50587483ed73968c8f8cda1bdf65c538561132"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/practice-setup.md",
+      "sha256": "323dbf4930013019ade0836ed61e740af5508a9dc88e27ad59852c7578fb5be0"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/quality-standards.md",
+      "sha256": "abfe3859d53e5396617b625cb5c0417cb6404084cc79b4c5a74b8096d1d5cae5"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/rating-and-level-anchors.md",
+      "sha256": "1b241ec0146dc61e2b2b51e9da1d9d12690a32d18611794c6911b863d6bfc028"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/record-architecture.md",
+      "sha256": "f70974056e5c49659bc8c9523a379d0e6e83705d2ddc5c6f19a614cafdcf8c1c"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/record-integrity.md",
+      "sha256": "d32162cc7265138080381f50c48ac55fe04974d6879330246d475e9f40af0949"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/records-and-educator-use.md",
+      "sha256": "d84cbdd77e55e6de51df007cf02d49e0daf46b3294d5f7a843f35759cd74addb"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/review-architecture.md",
+      "sha256": "e3401879d8ee6238b49c11f8d8ac35739237ae8053f353009580802345240c59"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/review-evidence.md",
+      "sha256": "66f29658367b52556c687b01b765727c145735feeed5fe619d448b2b4381342d"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/runtime-guide.md",
+      "sha256": "404b6098061bc97ec88bdfac5a0b1c30610a0fbea5cce0c9e46b9692bf7a1809"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/safety-framework.md",
+      "sha256": "3a12ac8289e09d9f74fa118892b02a8b7d639dea2f22468bba7cc3b876bfc155"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/safety-simulation.md",
+      "sha256": "d6f1b3a2f1885e5e3f1ec0512d46b92e74668a6e36ff981a9a48deec0f8068bf"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/simulation-core.md",
+      "sha256": "5acad0b02635dd5f7fb3c73603fd8bae2d2c266756709490fb0a8a12223c1023"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/simulation-quality.md",
+      "sha256": "15db806a824061be930434529fcea2edcfa8ed79f0586a01b14e1608cc57008c"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/studio-architecture.md",
+      "sha256": "318da5aa01bca3b20fa1da59b5b0f0ba6430bc502a9ec585ddc51cb2a1ee70cb"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/references/tension-map.md",
+      "sha256": "22f04036bf2a82c8b66e9bdf4238de4f03f6cbdf6d2eebea0a31e4303eb88b02"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/scripts/check_case_update.py",
+      "sha256": "82c513238cb57089f0077b017fd2194f811a81a51dca448f8c6b3c1c2d27437a"
+    },
+    {
+      "path": "skills/elderwell-counselling-skills-studio/scripts/validate_case_record.py",
+      "sha256": "b7e04509a9ea67fb52532cdc9c1ca7a3c7f8272d9fa0180bedd5be0ea3fa0f63"
+    },
+    {
+      "path": "skills/elderwell-differential-diagnosis-studio/README.md",
+      "sha256": "dae777c45ea9c8747c173638163d9fa91bb9bac72a6e5a98ec8b5cb6bf15e73a"
+    },
+    {
+      "path": "skills/elderwell-differential-diagnosis-studio/SKILL.md",
+      "sha256": "233000aeb2f53516df48490ae12fedfc2be09afb11d49342c0c1c4dcdd14219a"
+    },
+    {
+      "path": "skills/elderwell-differential-diagnosis-studio/agents/openai.yaml",
+      "sha256": "560be432fd318fad3530c884f514952ae3f3c4b3da144441213399ac881e4dd1"
+    },
+    {
+      "path": "skills/elderwell-differential-diagnosis-studio/assets/stacked-stones.svg",
+      "sha256": "7f919d99b58abbbcd4c7c6e70bab338f123557005052d5be8362d0435b1086db"
+    },
+    {
+      "path": "skills/elderwell-differential-diagnosis-studio/references/operating-and-case-framework.md",
+      "sha256": "729b37b877381fb35bee71f8e39d095c5bab9f5c1953ed2bb598b0d3112c6cf7"
+    },
+    {
+      "path": "skills/elderwell-differential-diagnosis-studio/references/professional-frames-and-scope.md",
+      "sha256": "460a072aa02f8550e8dee731ec89cd3fa970738aed0e0648e17c1c2a20d41a32"
+    },
+    {
+      "path": "skills/elderwell-differential-diagnosis-studio/references/supervisor-and-assessor-rubric.md",
+      "sha256": "90ce02d863da3be146bffff07a163217a12226ec7c136432c62dd75de8f128d2"
+    },
+    {
+      "path": "skills/elderwell-differential-diagnosis-studio/references/supervisor-framework.md",
+      "sha256": "da7bbcd57e27f39e698f9d52b5e3f7a71225d73e5be2b27e7ce4fa15f1e3d6ff"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/README.md",
+      "sha256": "bf80aff576ed05fb9da392c3d68cb2b659d94dcc89585119301265f98445d900"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/SKILL.md",
+      "sha256": "6def7c662ce3c949b2ad85b52875c9cf2a991d4fbc0c2c04936ac1887e29d7b6"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/agents/openai.yaml",
+      "sha256": "12377e024eb577c423e5040ae31eacf8b68361fdc8936f5bee81fca2246d973a"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/assets/stacked-stones.svg",
+      "sha256": "7f919d99b58abbbcd4c7c6e70bab338f123557005052d5be8362d0435b1086db"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/arc-research.md",
+      "sha256": "95808f4be485476355ac11d4ec495e93658d307a15e71c59c49acd8ca7ddeb06"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/assessment.md",
+      "sha256": "3712bcc5685c1577de8133e48ae9b60a277cae8b20836b3401075c3505989e3c"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/australia.md",
+      "sha256": "fc36573fd593a47dcd1db532a50e674e4f2febd67fabffc34e5ef786b76d05c7"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/development-arc.md",
+      "sha256": "f6faea4c39090dc9b1ac2031ffccf7c211e2a0d72ea36a4a3d760fa223ef89f6"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/evidence.md",
+      "sha256": "66af13912b6f9d952d2e2b7e4e42919ff43cb5000e886db827eb72323083fb29"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/historical.md",
+      "sha256": "ee636071adb012941b0fcdf03b5ee4d53cf017b6db439d72b0282a0988de3e46"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/independent-audit.md",
+      "sha256": "c6d07e1617693d093d651b384b6eb783a0abbaa80c00ef74670f70bffddfdf1e"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/indicators.md",
+      "sha256": "b67aa4dd58166fba42ba2a0e5e80c8c7cc43e74a8f667037b4a001d6c16bc575"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/international.md",
+      "sha256": "7c7d4216a550d11f58cf001bc152e9d00089dd1ef38d8b0bf92d48b8794e3eee"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/output-forms.md",
+      "sha256": "3c16a2e48b0736130b94c7cbb43d4dafd311b976b06a8a0d94aa6eec449d0dfe"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/public-method.md",
+      "sha256": "01c46159d60e990bbc1459fa45d5952dd72d04d2784734305122c4f5f21ef1cc"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/records.md",
+      "sha256": "55506299880b276c75a1748781c3c7601eeaa71821e0f94358c2fcdf89bc0d78"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/research-protocol.md",
+      "sha256": "1239d76d62277da9f1560fc0cb3583428ba8721275384fd7dee1ad57563fa02b"
+    },
+    {
+      "path": "skills/elderwell-government-performance-review/references/stewardship.md",
+      "sha256": "6df5d0e5a6fcd9fb2bd37b22482c859c83ef40ea1a08a9b8c43312875120ff89"
+    },
+    {
+      "path": "skills/elderwell-mysteries-and-dilemmas/README.md",
+      "sha256": "e3833937380c76f52a1f7a374ee7dfe75b0d8c149259f89ebfe79fffddb10474"
+    },
+    {
+      "path": "skills/elderwell-mysteries-and-dilemmas/SKILL.md",
+      "sha256": "47565d0438007c025fb9a0c2c35563adcfed4974f41f4deccfa34c4bc07676b8"
+    },
+    {
+      "path": "skills/elderwell-mysteries-and-dilemmas/agents/openai.yaml",
+      "sha256": "6ca85d8708891437cb309f5b664ff5e2c91b23f249593855c93abc81840d38f9"
+    },
+    {
+      "path": "skills/elderwell-mysteries-and-dilemmas/assets/stacked-stones.svg",
+      "sha256": "7f919d99b58abbbcd4c7c6e70bab338f123557005052d5be8362d0435b1086db"
+    },
+    {
+      "path": "skills/elderwell-mysteries-and-dilemmas/references/case-generation-framework.md",
+      "sha256": "fd879920bbc8edb5785a652bb0080d0c43094323fc43ba818d0bc6886cfe7d43"
+    },
+    {
+      "path": "skills/elderwell-mysteries-and-dilemmas/references/game-framework.md",
+      "sha256": "e7055d6198439dc1d8524fb90dab8f49f1a995235e997bb6a55420dd44313572"
+    },
+    {
+      "path": "skills/elderwell-mysteries-and-dilemmas/references/game-mechanics.md",
+      "sha256": "55622ceb4a38400bf539d2f9de3cad13d84f9b18ecb120ab229863aff3f14c8a"
+    },
+    {
+      "path": "skills/elderwell-mysteries-and-dilemmas/references/record-templates.md",
+      "sha256": "db14a44a96ea2a73a4c3bdd07efa3d7babe9ac8103563ecc352b3e591117374d"
+    },
+    {
+      "path": "skills/elderwell-mysteries-and-dilemmas/references/records-and-progress.md",
+      "sha256": "7ce0e5ac31373baa81deee4eb0b72d3f7f7d552cfad11758189148816dca04ae"
+    },
+    {
+      "path": "skills/elderwell-mysteries-and-dilemmas/scripts/check_records.py",
+      "sha256": "7eae4b42b74092f18b8a899845e9a10d572bdbe20bdc5d3862b5ba63531fbb8f"
+    },
+    {
+      "path": "skills/elderwell-news-currents/README.md",
+      "sha256": "cc37d51a9e757a2222d3d252e3ebf51e05a467ba2d9a3701c9eff2e6f83bb135"
+    },
+    {
+      "path": "skills/elderwell-news-currents/SKILL.md",
+      "sha256": "4a380cb1f1a9231cfb39839a922180c0920294a963d94fadd43de7991e289e82"
+    },
+    {
+      "path": "skills/elderwell-news-currents/agents/openai.yaml",
+      "sha256": "a0fdb3b8915d8dfe5db337401d6cbf9bc1f08882c0b46a0733f665144aeeadb5"
+    },
+    {
+      "path": "skills/elderwell-news-currents/assets/stacked-stones.svg",
+      "sha256": "7f919d99b58abbbcd4c7c6e70bab338f123557005052d5be8362d0435b1086db"
+    },
+    {
+      "path": "skills/elderwell-news-currents/references/continuity.md",
+      "sha256": "19700609508ca6bdc3bf048b395d52cf0c1b8801e86f8d3d5c2f2f3e3c886726"
+    },
+    {
+      "path": "skills/elderwell-news-currents/references/independent-audit.md",
+      "sha256": "4c5aaa8027553dd97cb287cabec0090ae7c872383412e67d49a173808e2be1bf"
+    },
+    {
+      "path": "skills/elderwell-news-currents/references/research-and-editorial.md",
+      "sha256": "2fd5ac64b6562cc262f7b0026c29e0cdfc4e269c09dc9dba3828876cc54cda1e"
+    },
+    {
+      "path": "skills/elderwell-philosophical-mentor/README.md",
+      "sha256": "51803d4e40ba32d074dddabb4212956ef38e5376080850d6de7244a096f869db"
+    },
+    {
+      "path": "skills/elderwell-philosophical-mentor/SKILL.md",
+      "sha256": "625bc66dcf7e7b238cbe8e7b5887d6192a8b1d3b6a0cebc8fd407b97504cbc30"
+    },
+    {
+      "path": "skills/elderwell-philosophical-mentor/agents/openai.yaml",
+      "sha256": "d53b023c7f9af08f91fa5506965f2a291cd6bb385c08616b662da973750d874b"
+    },
+    {
+      "path": "skills/elderwell-philosophical-mentor/assets/stacked-stones.svg",
+      "sha256": "7f919d99b58abbbcd4c7c6e70bab338f123557005052d5be8362d0435b1086db"
+    },
+    {
+      "path": "skills/elderwell-philosophical-mentor/references/boundaries-authorship-and-continuity.md",
+      "sha256": "b636a8ab1f14e1ee82ddebc19910e642b6d241237374a59150962a442b5b0eb4"
+    },
+    {
+      "path": "skills/elderwell-philosophical-mentor/references/civic-currents.md",
+      "sha256": "328e6093d43ce5c5f3c20c601e0e6f5a1a1a73a97b5d2e83135cfd795726f0a4"
+    },
+    {
+      "path": "skills/elderwell-philosophical-mentor/references/civic-issue-maps.md",
+      "sha256": "8ddfe8a08b1c50a45a0a65169385892aaeab693b8cc382b301fa4f5d6cbf0e8d"
+    },
+    {
+      "path": "skills/elderwell-philosophical-mentor/references/civic-understanding.md",
+      "sha256": "7e535f4262567993f4dfda150383ef521dd7bb8052f7b89e00c65ac58ae16d49"
+    },
+    {
+      "path": "skills/elderwell-philosophical-mentor/references/mixed-questions.md",
+      "sha256": "e2ff139080ddea6c458777dfa43257891eff8512d1885079513499dad1ff6434"
+    },
+    {
+      "path": "skills/elderwell-philosophical-mentor/references/personal-judgement.md",
+      "sha256": "b73b56965ce1b97df3ce99167f03b2b93b8afb324d6500731f03c5744d361be3"
+    },
+    {
+      "path": "skills/elderwell-philosophical-mentor/references/philosophical-practice.md",
+      "sha256": "359cdc6606182719cd826b22626db36eafb89db22841ad09b86df32e196f0c09"
+    },
+    {
+      "path": "skills/elderwell-philosophical-mentor/references/political-philosophy-library.md",
+      "sha256": "31fdd058b47957e6d63a1299504be628194a1eb166f94175f11dff8b22727788"
+    }
+  ]
+}

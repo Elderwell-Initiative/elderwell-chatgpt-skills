@@ -1,0 +1,15 @@
+interface:
+  display_name: Elderwell News Currents
+  short_description: Deeply researched news worth slowing down for
+  default_prompt: Use $elderwell-news-currents to research a substantial news magazine
+    about consequential developments in the topics I care about, with worthwhile further
+    reading.
+  icon_small: ./assets/stacked-stones.svg
+  icon_large: ./assets/stacked-stones.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

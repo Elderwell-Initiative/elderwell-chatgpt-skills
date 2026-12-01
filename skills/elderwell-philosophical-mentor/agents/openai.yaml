@@ -1,0 +1,14 @@
+interface:
+  display_name: Elderwell Philosophical Mentor
+  short_description: Encounter philosophy through life’s real questions
+  default_prompt: Use $elderwell-philosophical-mentor to explore my personal, civic
+    or mixed question through relevant established philosophy.
+  icon_small: ./assets/stacked-stones.svg
+  icon_large: ./assets/stacked-stones.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Elderwell Counselling Skills Studio
+  short_description: Fictional counselling practice with reflective feedback
+  default_prompt: Use $elderwell-counselling-skills-studio to show practice setup
+    and start Developing individual practice.
+  icon_small: ./assets/stacked-stones.svg
+  icon_large: ./assets/stacked-stones.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

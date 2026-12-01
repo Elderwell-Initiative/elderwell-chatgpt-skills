@@ -1,0 +1,13 @@
+interface:
+  display_name: Elderwell Mysteries and Dilemmas
+  short_description: Solve cases and strengthen judgement
+  default_prompt: Use $elderwell-mysteries-and-dilemmas to start an intermediate mystery.
+  icon_small: ./assets/stacked-stones.svg
+  icon_large: ./assets/stacked-stones.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

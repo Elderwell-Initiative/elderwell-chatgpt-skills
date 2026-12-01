@@ -1,0 +1,14 @@
+interface:
+  display_name: Elderwell Government Performance Review
+  short_description: Examine government performance through evidence
+  default_prompt: Use $elderwell-government-performance-review to assess a government,
+    policy or public claim, explaining responsibility, evidence and uncertainty.
+  icon_small: ./assets/stacked-stones.svg
+  icon_large: ./assets/stacked-stones.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

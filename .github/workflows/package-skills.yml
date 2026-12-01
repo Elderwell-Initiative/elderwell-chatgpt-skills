@@ -1,0 +1,61 @@
+name: Package Elderwell skills
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'skills/**'
+      - 'LICENSE.md'
+      - 'LICENSES/**'
+      - 'docs/source-manifest.json'
+      - 'scripts/package_skills.py'
+      - 'tests/**'
+      - '.github/workflows/package-skills.yml'
+  workflow_dispatch:
+    inputs:
+      draft_tag:
+        description: 'Optional tag for a PRIVATE draft release (example: v0.1.0-rc1). Leave empty to only build downloadable Actions artifacts.'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Test CSS case-record version guards
+        run: python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Build and validate seven packages
+        run: python3 scripts/package_skills.py
+      - name: Upload private build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: elderwell-seven-skills
+          path: |
+            dist/*.zip
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+      - name: Create private draft GitHub Release (manual opt-in only)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.draft_tag != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.draft_tag }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[A-Za-z0-9.-]+)?$ ]]; then
+            echo "Invalid release tag: $TAG" >&2
+            exit 1
+          fi
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists; refusing to overwrite it." >&2
+            exit 1
+          fi
+          gh release create "$TAG" dist/*.zip dist/SHA256SUMS.txt \
+            --draft --prerelease --target "$GITHUB_SHA" \
+            --title "Elderwell skills $TAG (private review draft)" \
+            --notes "Seven separately downloadable Elderwell skill ZIPs. Private review candidate only; do not publish until validation and approval."

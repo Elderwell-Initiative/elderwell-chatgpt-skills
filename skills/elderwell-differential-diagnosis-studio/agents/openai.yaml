@@ -1,0 +1,14 @@
+interface:
+  display_name: Elderwell Differential Diagnosis Studio
+  short_description: Fictional diagnostic reasoning with reflective feedback
+  default_prompt: Use $elderwell-differential-diagnosis-studio to start a Beginner
+    fictional case for general differential reasoning.
+  icon_small: ./assets/stacked-stones.svg
+  icon_large: ./assets/stacked-stones.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

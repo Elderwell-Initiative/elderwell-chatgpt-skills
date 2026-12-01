@@ -1,0 +1,14 @@
+interface:
+  display_name: Elderwell Agora
+  short_description: Practise philosophy in personal and public life
+  default_prompt: Use $elderwell-agora to help me test a personal, civic or mixed
+    judgement through a philosophical encounter.
+  icon_small: ./assets/stacked-stones.svg
+  icon_large: ./assets/stacked-stones.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
