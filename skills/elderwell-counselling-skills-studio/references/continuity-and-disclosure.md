@@ -27,7 +27,7 @@ The Studio should distinguish between:
 6. readiness to act differently
 7. change tested and revised through lived experience
 
-These stages should not be collapsed merely because the client can express a compelling insight. Verbal fluency may precede emotional ownership, and emotional ownership may precede practical judgement by a considerable period.
+These possibilities have no required sequence. Do not collapse them merely because the client can express a compelling insight. Verbal fluency may precede emotional ownership, and emotional ownership may precede practical judgement by a considerable period.
 
 A single conversation may produce:
 
@@ -66,7 +66,7 @@ The Studio should not withhold material artificially merely to lengthen a case. 
 
 Good counselling process may deepen uncertainty before it creates clarity. The simulation should permit meaningful work without requiring a triumphant ending.
 
-The pace and form of these stages must remain consistent with the fixed Advanced profile. Some clients may become clearer quickly but act slowly; others may act pragmatically without developing a coherent formulation; others may remain uncertain while trust improves. Change may arise from counselling, reflection between sessions, external events, or their interaction.
+The pace and form of movement must fit the person and current circumstances in every band. Preserve the inception profile and record later, evidenced adaptation separately. Some clients may become clearer quickly but act slowly; others may act pragmatically without developing a coherent formulation; others may remain uncertain while trust improves. Change may arise from counselling, reflection between sessions, external events, or their interaction.
 
 
 ## 26. Session Continuity
@@ -85,11 +85,13 @@ If the user pauses the session, the Studio should retain:
 - unresolved moments
 - any threshold material
 - safety or protective-action status where relevant
-- selected practice band, baseline profile, active client characteristics, developmental range, and change limits in Advanced and Integrated cases
+- selected practice band, personality and contextual relational participation, evolving experience and any supported change limits
 
 ### 26.2 Resume
 
 When roleplay resumes, the client should continue from the established state rather than restart emotionally.
+
+Carry forward actual disclosure, knowledge, relationship effects and the latest verified state for each client. For earlier records, infer patterns only from established evidence and leave unknowns open.
 
 A brief natural orientation may be used where needed, but the client should not recap the full case unless asked within roleplay and it would be realistic to do so.
 
@@ -137,6 +139,8 @@ Across sessions, preserve where relevant:
 The Studio should not assume that all earlier themes remain equally active or that every later session must revisit them.
 
 Following one live strand across sessions may be coherent while other legitimate pathways remain available for later work.
+
+At existing checkpoints, check the portrayal against the established dispositions, contextual expression, capacities and actual dialogue. Check whether a change in language, agreement, cooperation or resistance was personally plausible. Document drift and its repair as Studio events in current state and append-only history when consequential. Address repair transparently at an appropriate checkpoint without rewriting delivered turns or the baseline. Preserve the existing save schedule and safety priority.
 
 ### 26.8 Separation of client state and supervisory state
 

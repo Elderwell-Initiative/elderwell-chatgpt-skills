@@ -1,4 +1,4 @@
-# Case creation and continuity — CSS 0.2.5
+# Case creation and continuity — CSS 0.3.0
 
 ## Authority and storage
 
@@ -12,6 +12,7 @@ The file is accessible to the learner. Link it without reproducing unreached mat
 
 1. Resolve band, format, approach, focus and content scope using practice-setup.md and historical-harm.md when selected. Use existing defaults; ask at most one material setup question.
 2. Develop the template into a coherent person and initial state. Replace every placeholder with substantive content or a justified `Not applicable`. Do not begin from an opening and fill the dossier retrospectively.
+   For 0.3.0, complete Personhood baseline (inception) for each client and Evolving experience inside Current state. See [case construction](case-construction.md#63-personhood-and-relational-participation). Keep each partner’s baseline and evolving experience distinct alongside shared relationship context.
 3. Ground consequential patterns in dated or ordered events, concrete incidents, relationships and lived constraints. Establish ordinary life beyond the presenting concern. Separate objective fictional facts, client perceptions and interpretive hypotheses.
 4. Record the selected band's demands and why this person supports them. For Advanced, show interacting demands and consequential adaptation. For Integrated, explain which layers remain consequential if a prominent concern improves, and support several legitimate directions. Do not raise danger, maximise burdens or force delayed movement to justify a band.
 5. Preserve complete initial tension and working-interpretation snapshots inside the inception baseline, including statements, grounding and limits; pointers to mutable current sections are insufficient. Complete the current meaning register (which may state that no significant explanatory hypothesis is established) and the tension map, independent capacities, participation/change limits, knowledge/disclosure and safety state. For couples develop both people and the relationship, with independent knowledge.
@@ -31,7 +32,7 @@ If saving fails or is unavailable, stop before roleplay, identify the limitation
 - Does the baseline preserve strengths, preferences and multiple plausible meanings?
 - Does recorded complexity support the band, including independent consequences at Integrated?
 - Are participation and change limits coherent without scripted responses or arbitrary resistance?
-- Is the person distinct from other cases, including interaction style and case architecture?
+- Is the person distinct in ordinary life and in-session participation? Are the dispositions anchored in behaviour, are the six dimensions differentiated, and do the client’s purpose, contextual exception and movement possibilities fit?
 - Are safety conditions clear without extreme content being used as difficulty?
 - Could multiple sessions revisit material without needing a new secret cause or prescribed breakthrough?
 - Are named consequential people, material feasibility assumptions and relative dates grounded consistently?
@@ -49,7 +50,7 @@ Allow compatible incidental elaboration. Track consequential additions with prov
 
 For schemas 1.1 and 1.2 keep exactly one top-level Current state, Tension map and Meaning hypotheses — current section. Replace these current views in place at checkpoints; retain historical snapshots under Session history. State checkpoint and Last checkpoint metadata must agree, and the Current state must name that exact checkpoint. Legacy schema 1.0 records may lack the meaning register and State checkpoint; inspect their complete saved history and migrate only explicitly. Keep resolved or rejected tension/meaning IDs available with their status rather than deleting definitions referenced by history.
 
-Keep the inception baseline immutable. Append corrections with reasons and retain the original. Maintain a concise current-state summary with supporting session references. Append accurate turn/event history: speaker, brief excerpt or faithful summary, disclosure, interaction effects and uncertainty. Preserve visible learner/client turns when possible; never call summaries a verbatim transcript.
+At the existing checkpoints, use Current state (Evolving experience for 0.3.0) to document evidenced changes, remaining limits and drift or repair. Carry relevant drift and repairs into append-only history as Studio events with evidence. Keep the inception baseline immutable. Append corrections with reasons and retain the original. Maintain a concise current-state summary with supporting session references. Append accurate turn/event history: speaker, brief excerpt or faithful summary, disclosure, interaction effects and uncertainty. Preserve visible learner/client turns when possible; never call summaries a verbatim transcript.
 
 Apply the guarded update protocol below at each save. Follow the checkpoint schedule below, consolidating accumulated changes together rather than saving after each disclosure, feeling, interpretation or ordinary rupture/repair. Save to the same file identity with current revision/version guards where supported. Preserve the previous version and pending changes if saving fails; report the failure and pause longitudinal continuation until resolved. Do not erase history to keep the file short; archive transparently if necessary, retaining retrieval links.
 
@@ -77,6 +78,8 @@ At a pause, say the record is saved only after successful verification; otherwis
 
 For a new conversation, retrieve the same case's latest record. For a same-conversation resume, reuse the accessible verified pause checkpoint unless uncertainty or external changes require retrieval. Compare identity, revision, lifecycle and last checkpoint; resolve divergent versions before continuing. Read baseline, current state, tension map, current meaning register where present and relevant history. A legacy schema 1.0 record does not require a meaning register merely to resume. In legacy files inspect the entire record, including appended checkpoints after Preparation verification; an old top-level summary may be stale. Do not claim absent conversations are remembered.
 
+Use the saved personhood baseline, or the documented prior-case evidence, with current experience and actual client knowledge. Keep established dispositions recognisable. Record an exceptional long-term shift outside the inception baseline only when elapsed fictional time and credible lived experience support it.
+
 Establish time elapsed and plausible external fictional developments before their first use, recording their provenance. Do not engineer offstage breakthroughs, resolutions, disasters or a new central cause. Changes may be modest or absent; preserve ongoing circumstances.
 
 Keep each partner's knowledge separate and do not transfer supervision into client knowledge. Close only on user instruction or a required safety threshold; file inspection does not close a case. Fully read case material changes discovery conditions, not lifecycle.
@@ -85,9 +88,9 @@ Keep each partner's knowledge separate and do not transfer supervision into clie
 
 Store learner reasoning and developmental findings in a separate Supervisor Record when persisted. Judge visible process and demands actually delivered. Never penalise a learner for undisclosed case facts or infer their knowledge from file availability. Track reported inspection when interpreting discovery claims. A richer dossier is not independent causal evidence about generated client reactions.
 
-Existing cases retain their original CSS/schema pair, including 0.2.3/1.2 and 0.2.4/1.2. Apply the 0.2.5 working-state/checkpoint schedule prospectively without rewriting their version or baseline. Apply the current participation and review guidance prospectively where compatible; do not invent prior efforts, blocks or initial possibilities to satisfy new construction guidance. Preserve the baseline and document compatible new understanding through ordinary updates.
+Existing cases retain their original CSS/schema pair, including earlier schema 1.2 cases. Apply the current working-state/checkpoint, enactment and review guidance prospectively where compatible. Earlier records need no new personhood fields. Infer continuity from documented evidence, mark unknowns, and record compatible new developments in ordinary updates without retroactively designing the person or reconstructing initial possibilities.
 
-Legacy cases retain their original version. Reconstruct only from documented material; label migrated records `reconstructed legacy baseline`, distinguish new elaboration and never claim original hidden details have been recovered. Closed cases remain closed. Offer a fresh 0.2.5 case if available evidence cannot support the intended band.
+Legacy cases retain their original version. Reconstruct only from documented material; label migrated records `reconstructed legacy baseline`, distinguish new elaboration and never claim original hidden details have been recovered. Closed cases remain closed. Offer a fresh 0.3.0 case if available evidence cannot support the intended band.
 
 
 ## Content-scope retention and legacy compatibility

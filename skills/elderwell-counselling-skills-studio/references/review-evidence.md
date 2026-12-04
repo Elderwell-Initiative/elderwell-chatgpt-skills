@@ -168,6 +168,8 @@ Assessment should therefore consider both the form of the move and its apparent 
 
 ### 4.3 Score process, not outcome
 
+When describing simulated movement, cite what actually occurred and interpret it relative to the established person and present circumstances. Distinguish an observable response, a provisional interpretation of its significance, a stated intention and action supported by evidence. Consider cumulative trust, external developments, ordinary ways of agreeing or disagreeing and Studio drift. A polished disclosure or agreement alone is insufficient evidence of strong process. A quiet session with little change is insufficient evidence of weak process. Keep the existing rubric and scoring boundaries.
+
 The learner should not be rewarded merely because the client disclosed deeply, agreed with a formulation, became emotional, or reached insight.
 
 Strong process may produce:

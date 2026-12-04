@@ -2,13 +2,13 @@
 
 ## Download an individual skill
 
-Choose a skill from the front-page catalogue. When downloadable releases are published, open the GitHub Releases page and download that skill's individual ZIP file. **Do not extract the individual skill ZIP.** Releases remain private until explicitly approved for publication; currently available internal testing ZIPs may instead be obtained from a successful GitHub Actions build. For an Actions build, download the outer artifact archive, extract it, and select the desired individual skill ZIP within. Do not upload the entire collection as one skill.
+Choose a skill from the [front-page catalogue](../README.md#choose-an-experience). Open [GitHub Releases](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases), expand Assets on the release you want, and download that skill's individual ZIP file. Leave the individual ZIP intact for installation.
 
 Each package includes its own `SKILL.md` and supporting references, assets and metadata. You can inspect the source in GitHub before installation; checking the files or asking an AI host to review them is informative but not a guarantee of safety.
 
 ## Install through ChatGPT Work
 
-Start a new ChatGPT **Work** conversation, attach the selected individual skill ZIP without extracting it, and ask ChatGPT to review and install or update the skill. Follow any confirmation steps, then check the reported installation result. Installing or uploading Elderwell skills requires an eligible paid ChatGPT account with skill access; availability can vary by account and workspace. An uploaded attachment alone does not prove that a skill was installed persistently.
+Start a new ChatGPT **Work** conversation, attach the selected individual skill ZIP without extracting it, and ask ChatGPT to review and install or update the skill. Follow any confirmation steps, then check the reported installation result. Installation requires an account with Skills access. If your account offers a Skills page, you can also choose **Add → Upload from your computer**. See [OpenAI's Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) for availability and installation options. An uploaded attachment alone does not prove that a skill was installed persistently.
 
 After installation, ask for the skill by name and state your interest. For example:
 

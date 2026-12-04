@@ -6,7 +6,7 @@ Developing counselling skills requires more than studying theory. Students need 
 
 **Elderwell Counselling Skills Studio (CSS)** creates detailed fictional clients and a simulated relational environment in which counselling students, trainees and practitioners can practise their skills. Each client has their own history, circumstances, emotional experiences and ways of responding. Rather than following a predetermined script, the fictional client's participation develops in response to the learner's approach, providing opportunities to practise adapting to the complexities of counselling.
 
-CSS 0.2.5 organises cases around the client’s presenting predicament and possibilities for useful work. Explore what matters, what has already been tried and what makes proceeding difficult. Movement may involve emotion, practical choices, behaviour, relationships or a better-held uncertainty; each client retains their own direction and pace. A useful session need not end with insight, a decision or a solution.
+CSS 0.3.0 gives each client an established personality, characteristic ways of relating and a changing experience of the session. The character can respond differently across situations while retaining a recognisable temperament. Explore what matters, what has already been tried and what makes proceeding difficult. Movement may involve emotion, practical choices, behaviour, relationships or a better-held uncertainty; each client retains their own direction and pace. A useful session need not end with insight, a decision or a solution.
 
 During roleplay, the Studio uses the loaded case and the conversation so far. Ask **Pause roleplay** before leaving or moving to another conversation: the Studio consolidates the exchange into the case record, saves it and verifies the checkpoint. You can also request **Save checkpoint**. An abrupt interruption may lose exchanges since the last saved checkpoint.
 
@@ -65,6 +65,8 @@ Approach the Studio as a **learning environment, not a performance test**. Use t
 **Counselling Skills Studio is an educational simulation, not a substitute for supervised clinical training.**
 
 Its fictional clients and AI-generated developmental feedback provide opportunities for practice and reflection. They do not establish professional competence, guarantee clinical realism or replace qualified human teaching and supervision.
+
+The Studio offers a bounded simulation of human participation. AI clients may become more articulate, cooperative or responsive to counselling than the established person would plausibly be. Distinctive personality and relational patterns may also become less consistent over a long conversation. A convincing case record or a helpful client response does not establish fidelity to a real person or demonstrate counselling effectiveness.
 
 CSS does not provide therapy, diagnosis, accredited clinical supervision, professional certification or consequential assessment. Its feedback should be considered critically and may contain errors.
 

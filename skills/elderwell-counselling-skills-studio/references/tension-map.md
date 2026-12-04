@@ -1,4 +1,4 @@
-# Tension map — CSS 0.2.5
+# Tension map — CSS 0.3.0
 
 Create the initial map before the first client turn and maintain it in the case record. Preserve an inception snapshot within the baseline; keep exactly one top-level `## Tension map` as the authoritative current map, aligned with the State checkpoint. Store historical map snapshots only under session history. Its purpose is to preserve interacting and independent concerns, not identify one correct explanation. Record every significant concern even when it is not a neat pair of opposing values.
 

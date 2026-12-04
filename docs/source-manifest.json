@@ -1,6 +1,6 @@
 {
-  "snapshot_date": "2026-12-02",
-  "source": "Private distribution snapshot for the seven-skill release catalogue.",
+  "snapshot_date": "2026-12-05",
+  "source": "Packaged source for the seven-skill release catalogue.",
   "files": [
     {
       "path": "skills/elderwell-agora/README.md",
@@ -92,11 +92,11 @@
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/README.md",
-      "sha256": "a0c06eba25b8810441d187c3186671d258e97ef27bd567c5af266e9fae661931"
+      "sha256": "58524831dda0512b3c6aae951fd1e816d1be48722550f98a54ad11d8ce305a28"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/SKILL.md",
-      "sha256": "57415fbdd987ff37d78a8b5eced93124ac8cf3f8aec835d8e9d88d23f0cb6d39"
+      "sha256": "c9a7f9bc481177aca5e77315e0def6e2dc4a7e8662337625da3ea966783d0f8b"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/agents/openai.yaml",
@@ -104,7 +104,7 @@
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/assets/case-record-template.md",
-      "sha256": "fb6e51223b067deaa3c89774747072591869b472d4e930c566bb526edc4cd4ad"
+      "sha256": "d4347eae8cf44f3fe81e923c50ebca349f8c7446f454568994fc462fd03e36c2"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/assets/stacked-stones.svg",
@@ -124,11 +124,11 @@
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/case-construction.md",
-      "sha256": "57d45bea1f47ca67ced7b0da45b6fd14405da476cd287dd4b345e78d40b7fc6b"
+      "sha256": "17a392490cdebfeb056bac4dc7a304e482b9bc7064be5da67e20c778bace793b"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/case-record.md",
-      "sha256": "d9b2b93fc0caacdb3763384d757ec279c297c3bf7da2d9ec1f1ad994570d8301"
+      "sha256": "0e35cccf696e2aa68d41704ae56289b58fe97dc8fdf2ef9aeb80978f13db5b26"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/case-shaping.md",
@@ -136,15 +136,15 @@
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/continuity-and-disclosure.md",
-      "sha256": "d3f3f803189104c78e690e9f67d8249e444d2c457ab624633169fcef9d633997"
+      "sha256": "87ae26c88c9841a350e9495c108b9d1804a8fbaa32173f7a4276554bf660f91c"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/couples-practice.md",
-      "sha256": "efb71f44fda22279ae5c9051302498584863c3a4c15dca69dbd273960359e5b8"
+      "sha256": "0cc09f3ea8b0c06a50fd7439b7d7ef833ef421c532cef1f76572e502eb5cb018"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/first-debrief.md",
-      "sha256": "0848d0de11ce6f2f8bdc6e02bcee163d2b489619874bcc7f1a017c0c893adcc9"
+      "sha256": "a30d7274628c76af861ccd5103f4b7d383e85ae5583e2afa4b2f0d05e579944a"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/focused-reviews.md",
@@ -164,7 +164,7 @@
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/levels-and-advanced-calibration.md",
-      "sha256": "79447c46c5706545dde2d8c3e0cca24a3d86fb0d15dd27d71f54bb5ae53e8319"
+      "sha256": "f3d17170fe55cae1fc2ef058704dee2c0d2b89b0da37e7db97c2e7f951c44fcf"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/longitudinal-review.md",
@@ -188,11 +188,11 @@
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/operating-contract.md",
-      "sha256": "5e7e42ee11f045faa3be50218f50587483ed73968c8f8cda1bdf65c538561132"
+      "sha256": "7ffcc7f9a89ac6e1690256954b24dbfa7495979835091ef194317597e7e52bc5"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/practice-setup.md",
-      "sha256": "323dbf4930013019ade0836ed61e740af5508a9dc88e27ad59852c7578fb5be0"
+      "sha256": "46239335083a6a02858836944a3d8741b6b4572d4d2d515fee941fc1d13bfd6f"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/quality-standards.md",
@@ -208,7 +208,7 @@
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/record-integrity.md",
-      "sha256": "d32162cc7265138080381f50c48ac55fe04974d6879330246d475e9f40af0949"
+      "sha256": "e342bb7000ab21d521de2b20dfe98b28c1f8bd19f090920ab19e1140e16a52c5"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/records-and-educator-use.md",
@@ -220,11 +220,11 @@
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/review-evidence.md",
-      "sha256": "66f29658367b52556c687b01b765727c145735feeed5fe619d448b2b4381342d"
+      "sha256": "3370d331cf116e1412e2f83d41eeb56e3d1d239d1b25808764e62afb99ae699f"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/runtime-guide.md",
-      "sha256": "404b6098061bc97ec88bdfac5a0b1c30610a0fbea5cce0c9e46b9692bf7a1809"
+      "sha256": "a1fb0d0f211f68909f58b52f1997608b74bda7a419d8d926cd16643d3d30c356"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/safety-framework.md",
@@ -236,27 +236,27 @@
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/simulation-core.md",
-      "sha256": "5acad0b02635dd5f7fb3c73603fd8bae2d2c266756709490fb0a8a12223c1023"
+      "sha256": "1f9e75513da7c2b17f1a7574946114fe792a09835e4eaae652c681a8e146fbf2"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/simulation-quality.md",
-      "sha256": "15db806a824061be930434529fcea2edcfa8ed79f0586a01b14e1608cc57008c"
+      "sha256": "3b5e4d836224c4442f7ae23097e65bc5bcec7e87c0a0c5d92c612dd6c5ece53b"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/studio-architecture.md",
-      "sha256": "318da5aa01bca3b20fa1da59b5b0f0ba6430bc502a9ec585ddc51cb2a1ee70cb"
+      "sha256": "5fcc3f335891d86d49ea8c8a7c069274db68e62f6bc237fa59bbd72a5c9ba5e6"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/references/tension-map.md",
-      "sha256": "22f04036bf2a82c8b66e9bdf4238de4f03f6cbdf6d2eebea0a31e4303eb88b02"
+      "sha256": "b154ddcab99a7a19919dc14f3cc930a4218ca5ed5f6b31b37263630d1ae64e52"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/scripts/check_case_update.py",
-      "sha256": "82c513238cb57089f0077b017fd2194f811a81a51dca448f8c6b3c1c2d27437a"
+      "sha256": "442e13e63986919d89590a558f70108db67c68cbd01c4bb7860d8486e9194fa2"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/scripts/validate_case_record.py",
-      "sha256": "b7e04509a9ea67fb52532cdc9c1ca7a3c7f8272d9fa0180bedd5be0ea3fa0f63"
+      "sha256": "377aecdd57ac11adb7d2d565b469e6e9b036a7377a6ba1aeabacfc513fb9c80a"
     },
     {
       "path": "skills/elderwell-differential-diagnosis-studio/README.md",

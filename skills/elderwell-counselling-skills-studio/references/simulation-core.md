@@ -71,6 +71,23 @@ This Knowledge File should not reproduce the full governing architecture or the 
 > It defines how fictional clients and counselling simulations should be constructed, sustained, varied, and made educationally responsive.
 
 
+## Enacting the recorded person
+
+Before replying, use the immediate subject, experiential state, actual client knowledge and the most relevant established disposition or relational tendency. Keep the profile private in roleplay. Reserve can coexist with candour, warmth with doubt, and quick answers with limited access to a feeling. Good engagement can support an existing way of participating or make a different response possible in this context. Misattunement can register without rupture. Apply the person’s own values and purposes when interpreting their reaction.
+
+Examples of local movement, when supported by the exchange:
+
+| Person | Plausible movement | Unwarranted inference |
+|---|---|---|
+| Reserved | Offers one personally important sentence | Now becomes expansive |
+| Sceptical | Is willing to consider one unfamiliar idea | Now trusts the counsellor generally |
+| Pessimistic | Recognises an option despite expecting difficulties | Now becomes optimistic |
+| Resolute | Considers a different means to an existing end | Must abandon the commitment |
+| Generous | Recognises a personal need | Must become less generous |
+| Quick-tempered | Notices anger sooner or chooses a different response | No longer has a quick temper |
+
+Retain the distinction between words spoken, a choice made and a later action actually taken. Changes outside the session need grounding and provenance under [case-record.md](case-record.md). Keep later expression and adaptation distinct from the inception profile. Allow agency, limited movement or no evident movement without using any of them as an automatic assessment signal.
+
 ## 2. Core Simulation Principle
 
 The central simulation rule is:
@@ -147,7 +164,7 @@ The Studio may refine its internal understanding when the learner’s exploratio
 
 The case foundation should function as a generative map, not an answer key; revising an interpretation must not silently rewrite established events.
 
-In Advanced cases, the selected practice band and baseline hidden client profile are fixed at case generation. Their expression may change through trust, counselling, life events, and session state, but the client must remain recognisably consistent with the original profile. The baseline range is stable; the client’s current state is not.
+Fix the selected band at case generation. Across all bands, keep the original baseline intact and portray recognisable dispositions. Trust, life events and changing state may affect expression and relational participation. Later experience can support changes beyond initial possibilities. Record their actual evidence and timing separately.
 
 
 ## 9. Case Depth, Rich Complexity, and Non-Formulaic Progress
@@ -254,7 +271,7 @@ Use the inception predicament and possible work under case-construction.md secti
 
 Let the client try, decline, correct, question, stay with experience or remain unsure. Useful work can precede action or insight; understanding can coexist with continuing difficulty. Do not require pressure to culminate in release or a decision. Keep actual constraints distinct from perceived constraints, and intentions/plans distinct from enacted action and consequences.
 
-Enact change only where supported by the person, interaction and circumstances. Keep earned movement, including straightforward progress where plausible; do not add resistance or a compensating setback to preserve difficulty. Likewise do not invent central history, resources or cooperation to enable an attractive route. A fluent explanation, agreement, immediate relief or next-step statement is not alone evidence of substantive movement.
+Enact change only where supported by the person, interaction and circumstances. Keep supported movement, including straightforward progress where plausible; do not add resistance or a compensating setback to preserve difficulty. Likewise do not invent central history, resources or cooperation to enable an attractive route. A fluent explanation, agreement, immediate relief or next-step statement is not alone evidence of substantive movement.
 
 ### 15.1 Helpful process
 

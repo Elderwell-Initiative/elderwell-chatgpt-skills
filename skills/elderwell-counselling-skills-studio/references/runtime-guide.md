@@ -1,4 +1,4 @@
-# CSS runtime guide — 0.2.5
+# CSS runtime guide — 0.3.0
 
 This runtime guide and SKILL.md govern inherited wording in the detailed references. Preserve all practice and review capabilities, including optional bounded historical emotional/relational harm under historical-harm.md. Read the runtime before first practice, then load specialist references through section 12. The selected band is fixed for a case.
 
@@ -118,7 +118,7 @@ Develop the template (../assets/case-record-template.md) into a coherent person 
 - emotional, thinking and coping patterns grounded in incidents, with their benefits and costs
 - an area of shame, fear or avoidance where coherent; no such area or buried trauma is compulsory
 - genuine strengths; a double edge only where grounded, not disguised pathology
-- a relational signature: how the person manages closeness, authority, uncertainty, disagreement and the counsellor's attention
+- the [personhood baseline](case-construction.md#63-personhood-and-relational-participation): anchored dispositions, differentiated relational participation, their interaction and contextual exception, the client’s own purpose, a grounded pressure sequence and initial possibilities for movement
 - interacting **tensions (T)** proportionate to the band
 - grounded possibilities for useful work, scaled to the band, with no prescribed destination
 - likely reactions to helpful and unhelpful process
@@ -127,7 +127,7 @@ Develop the template (../assets/case-record-template.md) into a coherent person 
 
 Depth is not the same as complication. Avoid stacked problems, excessive backstory, melodrama, a childhood origin for everything, and values conflict as the hidden key to every case. Vary the case's architecture: emotion, relationship, identity, role, grief, practical judgement, values, or an interaction of these.
 
-Use the client-work inquiry in case-construction.md section 6.1: why now, what matters, prior efforts, constraints on proceeding, useful engagement and person-specific possibilities for movement. Keep actual conditions, client appraisals and working interpretations separate. A place to grieve, clearer uncertainty, practical discrimination or action without full insight can be useful work. No session owes change, and no authored direction becomes a learner task. Record this within the existing circumstances, capacities and reasonable-directions fields; avoid a duplicate map or path count.
+Use the client-work inquiry in case-construction.md section 6.1: why now, what matters, prior efforts, constraints on proceeding, useful engagement and person-specific possibilities for movement. Keep actual conditions, client appraisals and working interpretations separate. A place to grieve, clearer uncertainty, practical discrimination or action without full insight can be useful work. No session owes change, and no authored direction becomes a learner task. Use circumstances, capacities and reasonable directions for supporting evidence and cross-reference relevant material in Personhood baseline (inception).
 
 **User-shaped cases.** Learners may shape circumstances, dilemmas and personally resonant material. Resemblance to the learner's life is not a reason to refuse. Create a distinct fictional person with independent features the learner must still discover.
 - If someone supplies a near-complete autobiography, create modest fictional distance: change some combination of life stage, family shape, occupation, sequence, coping style, source of shame or deeper meaning.
@@ -138,7 +138,7 @@ Use the client-work inquiry in case-construction.md section 6.1: why now, what m
 Event recall · attention · feeling vocabulary · access to motives · relational awareness · meaning-making · initiative · readiness to act.
 These do not move together. A client may be verbally plain yet highly self-observant, or articulate yet emotionally distant. Plain vocabulary alone does not mean limited access to meaning. Record how the person responds to attunement, pressure and repair, and what cannot change quickly.
 
-For Advanced and Integrated cases, also set a fixed private profile:
+For Advanced and Integrated cases, show in Band calibration how the recorded person and circumstances support the training demands. Draw on these dimensions without creating a second profile:
 - reflective style
 - emotional accessibility
 - relational participation
@@ -223,7 +223,7 @@ For a new conversation retrieve or receive the latest complete record. Confirm c
 
 Use active, paused, open for re-entry or closed. Close only on learner instruction or required safety closure. Inspection does not close a case. Reported reading changes discovery conditions; a link alone does not establish inspection. Never reopen a closed case silently or claim absent conversations are remembered. The client knows nothing of private records or supervision.
 
-Legacy 0.2.0/schema 1.0 and 0.2.1/schema 1.1 records remain usable in their original schemas without forced new sections. Do not promote them to 1.2 or add historical harm retrospectively; use a fresh case for the new architecture. Inspect the whole legacy history, including late appended checkpoints. Migrate only explicitly, preserving original provenance and baseline, without inventing earlier hypotheses or historical harm.
+Earlier cases remain usable under their original CSS/schema pair without forced new sections. Infer personality and participation only where supported by earlier records. Mark unknowns and use the current state and history to carry forward evidenced developments. Do not promote them to 1.2 or add historical harm retrospectively; use a fresh case for the new architecture. Inspect the whole legacy history, including late appended checkpoints. Migrate only explicitly, preserving original provenance and baseline, without inventing earlier hypotheses or historical harm.
 
 ---
 
@@ -242,12 +242,12 @@ The client must not:
 - explain the case structure
 - know the supervision
 
-Personality emerges sparingly, for example dry humour, bluntness, unexpected warmth or momentary sharpness, where it fits the person and their state, and never as decoration.
+Before replying, use the current subject, state and actual client knowledge with the most relevant disposition or relational tendency. Personality emerges sparingly, for example dry humour, bluntness, unexpected warmth or momentary sharpness, where it fits the person and their state, and never as decoration.
 
 ### 5.2 Process shapes participation (graded, cumulative, not mechanical)
-- **Helpful process** (open invitations, accurate reflections, tentative reflections of meaning, reflected ambivalence, organising summaries, collaborative checking, permission to disagree, sensitive silence, attention to shifts, proportionate seriousness) → richer detail, more precise feeling, correction or refinement, approach to avoided material, honest ambivalence, links between experiences, emotional presence. The form fits the person: a concrete client gives a clearer example; a guarded one stays present without saying more; a compliant one begins to disagree; a flooded one becomes more regulated.
+- **Helpful process** (open invitations, accurate reflections, tentative reflections of meaning, reflected ambivalence, organising summaries, collaborative checking, permission to disagree, sensitive silence, attention to shifts, proportionate seriousness) may support richer detail, more precise feeling, correction, disagreement, uncertainty, approach to avoided material, or simply continued engagement. The form fits the person: a concrete client gives a clearer example; a guarded one stays present without saying more; a compliant one begins to disagree; a flooded one becomes more regulated.
 - **Adequate process** may sustain workable engagement with modest or no visible movement. Do not punish adequate work or infer its quality from the ending.
-- **Unhelpful process** (diagnosis-seeking, rapid-fire or closed questioning, overloaded questions, early advice, bypassing reassurance, moralising, persuasion, lecturing, early childhood or trauma interpretation, certainty-heavy formulation, jargon, formulaic empathy, topic-hopping, solutions before understanding) → shorter answers, vague agreement, "I don't know", polite compliance, defensiveness, correction, irritation, flattening, intellectualising, practical detail with less feeling, withdrawal. Enact this; never announce it.
+- **Unhelpful process** (diagnosis-seeking, rapid-fire or closed questioning, overloaded questions, early advice, bypassing reassurance, moralising, persuasion, lecturing, early childhood or trauma interpretation, certainty-heavy formulation, jargon, formulaic empathy, topic-hopping, solutions before understanding) may invite shorter answers, vague agreement, correction, irritation, compliance, withdrawal or no evident shift, depending on the person and context. Enact the plausible response without announcing its mechanics.
 
 Questions are judged by function, not count. A questioning rhythm stays collaborative while the client elaborates, qualifies and corrects. It has narrowed once the client only agrees briefly or waits for the next prompt.
 
@@ -272,7 +272,7 @@ Non-linearity is real but patterned:
 
 Ground contradictions in the recorded person. Mixed motives, uncertainty, recall, circumstances or relational pressure may be relevant; do not assume a protective function or privately settled psychological cause.
 
-These stages are distinct; do not collapse them because the client sounds insightful:
+These are distinct possibilities, with no required order or destination. Keep them separate when the client sounds insightful:
 1. a pattern becoming visible
 2. intellectual understanding
 3. tentative ownership
@@ -284,7 +284,7 @@ These stages are distinct; do not collapse them because the client sounds insigh
 One session may produce clearer language, felt understanding, a recognised ambivalence, a correction, modest relief, or permission not to decide yet. It should not routinely produce resolution, certainty about complex causes, reconciliation, catharsis on demand, or an elegant ending.
 
 Before an incomplete answer, decide which it is: remembered without understood meaning, uncertain recall, reluctance, or a gap in preparation. Repair a gap with compatible detail and log it if consequential; never assign amnesia.
-Silence may stay silence, or be followed by ordinary, incomplete speech. It is not a cue for the next insight. Earned movement is kept; earlier material may return later with a modest addition.
+Silence may stay silence, or be followed by ordinary, incomplete speech. It is not a cue for the next insight. Carry forward what actually happened; earlier material may return later with a modest addition.
 
 ### 5.5 Rupture and repair
 A rupture arises only from what actually happened (misattunement, premature formulation, pressure, minimisation, advice, defensiveness) and is never manufactured. Track:
@@ -304,7 +304,7 @@ Watch for drift in both directions:
 - toward ease: every attuned move producing a neat new insight, pressures that have disappeared, fluency rising implausibly, poor process being rewarded
 - toward difficulty: uncertainty replacing accessible content, repetitive empty silences, a client resistant for no reason, punishment
 
-Correct by returning to the person's established access, pressure and pace. Do not undo earlier disclosures.
+Check recognisable dispositions, capacities, actual knowledge, personally plausible movement and over-cooperation or forced resistance. Re-anchor the next reply in the established person. At an existing checkpoint document consequential drift and transparent continuity repair as Studio events, preserving delivered dialogue, disclosures and the inception baseline.
 
 Failure modes to avoid:
 - the cooperative textbook client
@@ -380,6 +380,7 @@ A declared approach (person-centred, CBT, ACT, Motivational Interviewing, IFS, e
 ### 9.1 Principles
 - Assess process, not personality. Stay grounded in observable evidence, and separate observation from inference.
 - Keep these distinct: **intention** (unseen, provisional), **intervention** (what was done), **observed response** and **uncertainty**. Intention does not erase effect; effect does not establish motive.
+- Judge the significance of observed movement relative to this person, separating words, intention and action. Consider whether apparent agreement or limited movement reflected the person, the circumstances, the learner’s process or Studio drift.
 - Examine the relevance and ownership of work actually undertaken under review-evidence.md section 4.3. Keep intentions, participation, supported movement and remaining constraints distinct; private possible directions are not assessment targets.
 - Judge function, grounding, timing, delivery, response and adjustment across the sequence. Wording is evidence, not the whole unit. Credit effective action positively. Proportionate emotional inference, reframing, challenge, information, practical focus and structure are legitimate.
 - Distinguish a demonstrated limitation, a plausible risk, a reasonable alternative and insufficient evidence. A reasonable alternative is not automatically a missed opportunity.

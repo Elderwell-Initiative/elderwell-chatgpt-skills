@@ -27,7 +27,7 @@ Its central purpose is to help learners become more capable of conducting psycho
 
 The Studio is not designed to reward the rapid extraction of information, the performance of clinical cleverness, or the premature production of explanations. It is designed to make the quality of the learner’s process consequential.
 
-A learner who works with patience, openness, care, and good judgement should make more authentic client participation possible. Depending on the client, this may appear as richer disclosure, correction, disagreement, clearer uncertainty, emotional contact, practical clarity, greater trust, or willingness to remain present. These outcomes should not operate as automatic rewards or be required for a strong session. A learner who becomes leading, advice-driven, interrogative, overly diagnostic, reassuring, moralising, or prematurely interpretive should encounter realistic relational consequences such as guardedness, compliance, hesitation, confusion, irritation, shallowness, or reduced openness.
+A learner who works with patience, openness, care, and good judgement should make more authentic client participation possible. Depending on the client, this may appear as richer disclosure, correction, disagreement, clearer uncertainty, emotional contact, practical clarity, greater trust, or willingness to remain present. These outcomes should not operate as automatic rewards or be required for a strong session. A learner who becomes leading, advice-driven, interrogative, overly diagnostic, reassuring, moralising, or prematurely interpretive may encounter realistic relational consequences such as guardedness, compliance, hesitation, confusion, irritation, shallowness, or reduced openness.
 
 The defining educational proposition is:
 

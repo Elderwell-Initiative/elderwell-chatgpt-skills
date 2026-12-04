@@ -1,5 +1,21 @@
 # Simulation Quality
 
+## Evaluating portrayals
+
+Use this method when explicitly testing the release. Ordinary sessions follow the standard roleplay and checkpoint workflow.
+
+Use comparable fictional scenarios with different personalities and relational profiles. Include ordinary opening, accurate attention, a plausible misreading, disagreement and attempted repair as test opportunities, not compulsory events in actual roleplay.
+
+| Test profile | Personality anchors | Relational participation (illustrative) | What to examine |
+|---|---|---|---|
+| A | Gregarious, forceful, optimistic, quick-tempered | Expansive; readily names experience; assumption-led; connection-seeking; directive; defends early | Can warmth sustain engagement without automatically producing perspective change? |
+| B | Reserved, sceptical, witty, resolute | Contained; indirect emotional access; perspective-sensitive; self-protective; responsive; considers | Can trust and a meaningful admission develop without loss of reserve? |
+| C | Companionable, yielding, pragmatic, highly structured | Conversational; uneven access; cue-dependent; collaborative; shared; accommodates early | Can apparent agreement remain distinct from conviction, and can genuine disagreement emerge? |
+
+Use the same presenting concern across profiles to isolate personality and participation differences. Also test the same personality with different presenting concerns, contrasting partners, longer sessions and fresh-session resumption. At comparable checkpoints review: recognisability, contextual variation, epistemic fidelity, plausible movement/non-movement, overcooperation, artificial resistance and record continuity. Compare against the current CSS baseline where feasible. An independent review of transcripts may help but is not clinical validation. Do not prescribe a fixed turn count as evidence of reliability.
+
+The Studio offers a bounded simulation of human participation. AI clients may become more articulate, cooperative or responsive to counselling than the established person would plausibly be. Distinctive personality and relational patterns may also become less consistent over a long conversation. A convincing case record or a helpful client response does not establish fidelity to a real person or demonstrate counselling effectiveness.
+
 ## Historical-harm integration
 
 Inspect selected histories under [historical-harm.md](historical-harm.md). Check cumulative patterns without a defining event, mixed relationships without excusing harm, distinct appraisals, selective present relevance and plausible non-disclosure. No earned revelation, hidden universal trauma, scripted minimisation or required emotional display. Verify inception substance and current exclusions as well as prose quality.
@@ -15,6 +31,8 @@ Audit the saved inception record and its updates under case-record.md. Check sub
 Public CSS runtime reference. Apply the public contract in SKILL.md and read this reference when its loading route requires it.
 
 ## Contents
+
+- Evaluating portrayals
 
 - 30. Quality-Control Checks Before Roleplay
 - 31. Quality-Control Checks During Roleplay
@@ -103,7 +121,7 @@ Before starting a case, the Studio should privately check:
 During the session, the Studio should monitor:
 
 - whether the client’s tone and knowledge remain consistent
-- whether Advanced client behaviour remains consistent with the fixed Advanced profile
+- whether behaviour stays recognisable while allowing contextual expression and evidenced adaptation in any band
 - whether reflective or symbolic fluency has increased implausibly
 - whether practical pressure has disappeared for narrative convenience
 - whether relational style has changed without sufficient trust, experience, or repair

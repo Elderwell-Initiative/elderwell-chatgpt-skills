@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Structural CSS 0.2.0–0.2.5 checks; not psychological or storage verification."""
+"""Structural CSS 0.2.0–0.3.0 checks; not psychological or storage verification."""
 import argparse
 import re
 import sys
@@ -11,8 +11,20 @@ REQUIRED = (
     'Preparation verification',
 )
 CURRENT = ('Current state', 'Tension map', 'Meaning hypotheses — current')
-SUPPORTED = (('0.2.0', '1.0'), ('0.2.1', '1.1'), ('0.2.2', '1.2'), ('0.2.3', '1.2'), ('0.2.4', '1.2'), ('0.2.5', '1.2'))
+SUPPORTED = (('0.2.0', '1.0'), ('0.2.1', '1.1'), ('0.2.2', '1.2'), ('0.2.3', '1.2'), ('0.2.4', '1.2'), ('0.2.5', '1.2'), ('0.3.0', '1.2'))
 HISTORICAL_SCHEMA = '1.2'
+PERSONHOOD_PAIR = ('0.3.0', '1.2')
+PERSONHOOD_FIELDS = (
+    'Personality', 'Relational participation', 'Defining interactions',
+    'Ordinary context', "Client's present purpose", 'Pressure sequence',
+    'Exception', 'Initial possibilities for movement',
+)
+EXPERIENCE_FIELDS = (
+    'Current experiential state and relational conditions',
+    'Observed recognition, expression, reconsideration or choice',
+    'Remaining uncertainties, stable features and external limits',
+    'Evidenced relational adaptation', 'Simulation drift and continuity repair',
+)
 SCOPES = ('Standard case scope', 'Historical harm included', 'Specified historical theme')
 HARM_FIELDS = (
     'Selected scope', 'History and timing', 'Evidential status', 'Life since',
@@ -47,13 +59,52 @@ def field(text, name):
     return match.group(1).strip() if match else ''
 
 
+def subsection(body, heading):
+    pattern = r'^### ' + re.escape(heading) + r'[^\S\r\n]*\r?\n(.*?)(?=^### |\Z)'
+    return re.findall(pattern, body, re.M | re.S)
+
+
+def required_bullets(text, labels, context):
+    errors = []
+    for label in labels:
+        pattern = r'^- ' + re.escape(label) + r':([^\r\n]*)'
+        values = re.findall(pattern, text, re.M)
+        if len(values) != 1 or not values[0].strip() or values[0].strip().startswith('['):
+            errors.append(context + ': missing, empty, duplicate or unfilled field: ' + label)
+    return errors
+
+
+def validate_personhood(initial, current, couples):
+    errors = []
+    profiles = subsection(initial, 'Personhood baseline (inception)')
+    if len(profiles) != 1:
+        errors.append('Require exactly one Personhood baseline (inception) subsection')
+    elif couples:
+        partners = re.split(r'^#### ([^\r\n]+)\r?\n', profiles[0], flags=re.M)
+        if len(partners) != 5 or len({name.strip().casefold() for name in partners[1::2]}) != 2:
+            errors.append('Couples require two distinctly named partner profiles under Personhood baseline')
+        else:
+            if partners[0].strip():
+                errors.append('Put couple baseline material inside the two partner profiles')
+            for name, profile in zip(partners[1::2], partners[2::2]):
+                errors.extend(required_bullets(profile, PERSONHOOD_FIELDS, name))
+    else:
+        errors.extend(required_bullets(profiles[0], PERSONHOOD_FIELDS, 'Personhood baseline'))
+    experience = subsection(current, 'Evolving experience')
+    if len(experience) != 1:
+        errors.append('Require exactly one Evolving experience subsection in Current state')
+    else:
+        errors.extend(required_bullets(experience[0], EXPERIENCE_FIELDS, 'Evolving experience'))
+    return errors
+
+
 def validate(text, saved=False, baseline=None):
     errors = []
     version, schema = field(text, 'CSS version'), field(text, 'Schema version')
     modern = (version, schema) in SUPPORTED[1:]
     historical = (version, schema) in SUPPORTED and schema == HISTORICAL_SCHEMA
     if (version, schema) not in SUPPORTED:
-        errors.append('Supported CSS/schema pairs: 0.2.0/1.0, 0.2.1/1.1, 0.2.2/1.2, 0.2.3/1.2, 0.2.4/1.2 and 0.2.5/1.2')
+        errors.append('Supported CSS/schema pairs: ' + ', '.join('/'.join(pair) for pair in SUPPORTED))
     for heading in REQUIRED + (('Meaning hypotheses — current',) if modern else ()):
         found = bodies(text, heading)
         if not found or not all(body.strip() for body in found):
@@ -74,6 +125,12 @@ def validate(text, saved=False, baseline=None):
     for key in ('CSS version', 'Schema version', 'Case ID', 'Revision', 'Selected level', 'Format', 'Last checkpoint', 'State checkpoint', 'Content scope', 'Historical theme', 'Content exclusions'):
         if metadata and len(re.findall(r'^- ' + re.escape(key) + ':', metadata[0], re.M)) > 1:
             errors.append('Duplicate metadata: ' + key)
+    if (version, schema) == PERSONHOOD_PAIR:
+        current = bodies(text, 'Current state')
+        errors.extend(validate_personhood(
+            initial[0] if initial else '', current[0] if current else '',
+            couples=field(text, 'Format') == 'Couples',
+        ))
     if historical:
         scope = field(text, 'Content scope')
         if scope not in SCOPES:

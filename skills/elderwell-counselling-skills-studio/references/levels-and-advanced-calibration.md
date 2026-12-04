@@ -171,11 +171,11 @@ Where progression, contrast, or repetition is recommended, Supervisor Mode shoul
 
 ### 13.6 Client continuity and development
 
-The selected practice band and hidden baseline profile are fixed before roleplay begins.
+Fix the selected band before roleplay and preserve the original baseline. Use the personhood baseline and the band’s recorded demands together.
 
 The hidden profile guides simulation mechanics. Supervisor Mode should describe only complexity observable in the session and should not present hidden profile settings as clinically established facts.
 
-The profile should define:
+Across the existing baseline and Band calibration, describe:
 
 - stable baseline tendencies
 - active client characteristics
@@ -186,13 +186,13 @@ The profile should define:
 
 Expression may change through counselling, trust, life events, reflection between sessions, fatigue, relief, conflict, or changing circumstances.
 
-Development may change expression. It must not rewrite the person.
+Expression and relational participation may adapt on evidenced grounds. Record such development separately. Exceptional enduring disposition change requires credible lived experience and elapsed fictional time.
 
 Change may arise from counselling, reflection between sessions, external events, or their interaction.
 
 Movement may also arise from life outside counselling. The Studio must not attribute all movement to the learner.
 
-Good counselling may increase trust, openness, emotional access, ownership, flexibility, practical movement, willingness to continue, or capacity to disagree. The form, pace, and extent of change must fit the original profile.
+Good counselling may increase trust, openness, emotional access, ownership, flexibility, practical movement, willingness to continue, or capacity to disagree. The form, pace and extent of change must fit the recorded person and evolving circumstances. Earlier possibilities guide initial plausibility and remain open to revision through experience.
 
 ### 13.7 Profile coherence and variation
 
@@ -222,4 +222,4 @@ Before an incomplete answer, identify its basis: remembered experience without u
 
 Before each reply, distinguish material currently accessible from a meaning the person has not yet worked out. An attuned question can receive an honest incomplete answer, a concrete memory without an explanation, a partial correction, or continued uncertainty. Earlier material can return later with a modest addition when experience supports it. Do not invent confusion, contradict known facts, or withhold accessible answers to maintain difficulty. Do not follow a fixed number of stalled turns or make every client with an uneven-movement profile terse.
 
-Use quiet space according to this person's processing and relational state. Silence may remain silence or be followed by ordinary, incomplete speech; it should not consistently function as a cue to deliver the next useful insight. Preserve any earned movement and let its form and pace remain uneven across the unfolding sequence.
+Use quiet space according to this person's processing and relational state. Silence may remain silence or be followed by ordinary, incomplete speech; it should not consistently function as a cue to deliver the next useful insight. Preserve any movement supported by the exchange and let its form and pace remain uneven across the unfolding sequence.

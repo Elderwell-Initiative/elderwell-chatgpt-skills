@@ -22,6 +22,8 @@ For schema 1.2 selected-history records, require the nine historical-harm fields
 
 Verify saving and retrieval through the host's actual results. A local structural check does not establish that a remote save succeeded. Failed saves and competing versions must preserve the last good record and pending changes. Follow case-record.md for version guards, readback and continuity decisions. State unavailable saving/retrieval capabilities plainly; use a confirmed manual record handoff or decline longitudinal continuation.
 
+For 0.3.0/1.2, check the Personhood baseline (inception) and Evolving experience in their existing authoritative sections. Check each partner’s evidence separately. On later checkpoints keep inception text intact and trace consequential drift corrections or changes through current state and append-only history.
+
 ## Legacy support
 
 Keep original legacy records and their schema versions. Existing 1.0/1.1 records remain usable without invented retrospective content. Never insert a new historical-harm baseline into an old case or claim a stronger initial case existed historically.

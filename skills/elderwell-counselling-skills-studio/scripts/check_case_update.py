@@ -16,7 +16,7 @@ import re
 import sys
 from pathlib import Path
 
-from validate_case_record import HISTORICAL_SCHEMA, REQUIRED, SUPPORTED, bodies, field, sections, validate
+from validate_case_record import HISTORICAL_SCHEMA, PERSONHOOD_PAIR, REQUIRED, SUPPORTED, bodies, field, sections, validate
 
 
 def check_update(previous, candidate, expected_revision=None):
@@ -37,6 +37,8 @@ def check_update(previous, candidate, expected_revision=None):
     if previous_schema in SUPPORTED and candidate_schema in SUPPORTED:
         if SUPPORTED.index(candidate_schema) < SUPPORTED.index(previous_schema):
             errors.append('CSS/schema downgrade is not permitted')
+        if candidate_schema == PERSONHOOD_PAIR and previous_schema != candidate_schema:
+            errors.append('Earlier cases retain their version; start a new case for the 0.3.0 personhood baseline')
         if previous_schema[1] != HISTORICAL_SCHEMA and candidate_schema[1] == HISTORICAL_SCHEMA:
             errors.append('Legacy cases retain their schema; use a new case for schema 1.2')
     if previous_schema in SUPPORTED and previous_schema[1] == HISTORICAL_SCHEMA:

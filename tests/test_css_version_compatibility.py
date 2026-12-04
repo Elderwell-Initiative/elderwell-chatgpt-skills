@@ -24,7 +24,7 @@ class CSSVersionCompatibility(unittest.TestCase):
         self.assertEqual(SUPPORTED, (
             ("0.2.0", "1.0"), ("0.2.1", "1.1"),
             ("0.2.2", "1.2"), ("0.2.3", "1.2"),
-            ("0.2.4", "1.2"), ("0.2.5", "1.2"),
+            ("0.2.4", "1.2"), ("0.2.5", "1.2"), ("0.3.0", "1.2"),
         ))
         self.assertFalse(any("Supported CSS/schema pairs" in e for e in validate(TEMPLATE)))
 
@@ -65,6 +65,18 @@ class CSSVersionCompatibility(unittest.TestCase):
                 previous = versioned(version, "1.2")
                 errors = check_update(previous, TEMPLATE)
                 self.assertFalse(any("Legacy cases retain their schema" in e for e in errors), errors)
+
+    def test_existing_case_cannot_acquire_a_retroactive_personhood_baseline(self):
+        previous = versioned("0.2.5", "1.2")
+        errors = check_update(previous, TEMPLATE)
+        self.assertTrue(any("Earlier cases retain their version" in error for error in errors), errors)
+
+    def test_personhood_baseline_is_required_for_new_cases_only(self):
+        previous = TEMPLATE.replace("### Personhood baseline (inception)", "### Removed baseline")
+        errors = validate(previous)
+        self.assertTrue(any("Personhood baseline (inception)" in error for error in errors), errors)
+        legacy = previous.replace("- CSS version: 0.3.0", "- CSS version: 0.2.5")
+        self.assertFalse(any("Personhood baseline (inception)" in error for error in validate(legacy)))
 
     def test_unknown_version_is_rejected(self):
         errors = validate(versioned("0.2.99", "1.2"))

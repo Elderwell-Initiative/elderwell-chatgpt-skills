@@ -1,7 +1,7 @@
 # CSS Case Record — [Name]
 
 ## Metadata and setup
-- CSS version: 0.2.5
+- CSS version: 0.3.0
 - Schema version: 1.2
 - Case ID: [unique stable ID]
 - Created: [date]
@@ -29,6 +29,19 @@
 
 ### Person and ordinary life
 [Identity/life stage; routines, interests, preferences, strengths, irritations, characteristic speech and state-dependent variations. For couples establish each person separately.]
+
+### Personhood baseline (inception)
+
+[For an individual, use the eight fields once. For couples, repeat the eight fields under separate level-four headings naming each partner. Record their shared context under Relationships. Replace this instruction with case material and use existing IDs or cross-references where helpful.]
+
+- Personality: [approximately four defining dispositions, each with an observable ordinary-life anchor; fewer if sufficient]
+- Relational participation: [expressive manner, access to own experience, understanding others, stance toward counsellor, session initiative and response to disagreement; give context]
+- Defining interactions: [one or two interactions of disposition and relational participation]
+- Ordinary context: [relevant interests, values, routines or humour; refer to existing ordinary-life material]
+- Client's present purpose: [what this client wants from the encounter, including uncertainty]
+- Pressure sequence: [cue, likely personal meaning and response; distinguish established evidence and provisional interpretation]
+- Exception: [a context where the person responds differently]
+- Initial possibilities for movement: [plausible openings, current constraints and what may require later experience or external change]
 
 ### Established facts and timeline
 | ID | Event or circumstance | Timing | Evidential status |
@@ -96,6 +109,16 @@ No significant explanatory hypothesis established. Replace this statement when w
 Checkpoint: baseline before first client turn
 
 [Present emotional/relational position, active pressures, work actually undertaken or declined, reached disclosures, owned/qualified/rejected meanings, actions and safety status. Keep possible work, intended action, enacted change and observed consequences distinct; record remaining constraints. Cite session entries when they exist. At inception state these explicitly rather than leave empty.]
+
+### Evolving experience
+
+[Use the following compact fields in Current state. For couples, identify each partner’s experience and shared conditions explicitly. At inception distinguish present conditions from changes for which there is no evidence yet.]
+
+- Current experiential state and relational conditions: [relevant emotions, trust, pressures and relationship effects]
+- Observed recognition, expression, reconsideration or choice: [what occurred, distinguishing intention from enacted change]
+- Remaining uncertainties, stable features and external limits: [what still applies]
+- Evidenced relational adaptation: [what changed in how the person participates, in what context and with what evidence, or none observed]
+- Simulation drift and continuity repair: [what occurred or none observed; record any repair with session evidence]
 
 ## Session history
 No client or learner turns delivered yet. Append the opening when delivered; use stable S01-T01 etc. Record accurate turns or explicitly labelled summaries, changes and ending/restart state. Keep supervision outside client knowledge.

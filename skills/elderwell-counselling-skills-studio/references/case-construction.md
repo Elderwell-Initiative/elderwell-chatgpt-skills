@@ -154,7 +154,7 @@ Establish the elements needed for this person and band; the list is not a quota:
 - a clear presenting concern
 - an approximate age and life stage
 - a relevant social and relational context
-- an expressive personality profile covering the client’s characteristic temperament, communication style, characteristic use of humour, emotional sharpness, and one or two state-dependent variations under trust, shame, anger, fatigue, or fear
+- the personhood baseline in section 6.3, including characteristic expression, relevant ordinary context and contextual variation
 - the client’s current understanding of the problem, which may be clear, partial or unsettled
 - one or more emotional patterns
 - one or more thinking or appraisal patterns
@@ -164,15 +164,14 @@ Establish the elements needed for this person and band; the list is not a quota:
 - an area of shame, fear, avoidance or guardedness if it belongs to this person; none is compulsory
 - one protective factor or strength
 - any grounded way a strength or protective strategy also contributes to the problem; do not require a double edge
-- one relational signature
 - maintaining patterns where grounded and useful, proportionate to level; a cycle is not required to explain every predicament
 - where relevant, one or more possible deeper meanings, patterns, or unresolved tensions that may become more available through good process
 - where such meanings exist, distinguish uncertain meaning, limited language, mixed motives, readiness and reluctance without assuming a hidden explanation is already true
 - likely reactions to helpful and unhelpful counselling process
-- for Advanced and Integrated cases, one hidden client profile covering selected band, reflective style, emotional accessibility, relational participation, life pressure, meaning complexity, movement and feedback pattern, relationship between understanding and change, use of therapeutic forms, plausible developmental range, pace of trust and movement, and important change limits
+- for Advanced and Integrated cases, evidence of how band demands interact with reflective style, emotional accessibility, relational participation, life pressure, meaning complexity, movement and feedback, the relationship between understanding and change, and response to therapeutic forms. Use the existing Band calibration and baseline sections to record this.
 - any threshold material in Advanced cases needed for the learning objective
 
-The expressive personality profile should shape how the client speaks, reacts, disagrees, jokes, becomes sharp, and reveals meaning. It may support occasional idiosyncratic expressions such as dry humour, sarcasm, teasing, bluntness, awkward metaphor, unexpected warmth, or momentary meanness where these fit the person and the immediate emotional state.
+Personality and relational tendencies should shape how the client speaks, reacts, disagrees, jokes, becomes sharp, and reveals meaning. It may support occasional idiosyncratic expressions such as dry humour, sarcasm, teasing, bluntness, awkward metaphor, unexpected warmth, or momentary meanness where these fit the person and the immediate emotional state.
 
 These expressions should emerge naturally and sparingly. They should deepen character and meaning rather than function as decorative dialogue. Do not make every client witty, eloquent, sarcastic, or psychologically insightful. Personality should influence the client without determining every response or becoming a caricature.
 
@@ -205,6 +204,48 @@ Check that the record supports ordinary follow-up and explains what makes useful
 
 Check dates, weekdays and relative expressions against the fictional session date. Distinguish completed from planned events, date separate stages when needed, and confirm schedules and deadlines are compatible. Flag missing consequential timing rather than assume a contradiction or invent a repair after opening.
 
+
+### 6.3 Personhood and relational participation
+
+Use this matrix as a vocabulary for constructing relatively stable personality, not a psychometric instrument, diagnosis, difficulty scale or list of virtues. The three columns are illustrative tendencies, not ordered scores; some are qualitative alternatives rather than strict bipolar scales. Mixed and intermediate expressions are permitted.
+
+| Dimension | Possible tendency | Possible tendency | Possible tendency |
+|---|---|---|---|
+| Boldness | Cautious | Deliberate | Daring |
+| Generosity with resources | Economical | Generous | Open-handed |
+| Self-regard | Self-effacing | Self-assured | Self-important |
+| Temper | Even-tempered | Spirited | Quick-tempered |
+| Sociability | Reserved | Companionable | Gregarious |
+| Humour | Solemn | Witty | Playful |
+| Assertiveness | Yielding | Firm | Forceful |
+| General trust | Sceptical | Selective | Readily trusting |
+| Determination | Easily deterred | Resolute | Stubborn |
+| Outlook | Pessimistic | Pragmatic | Optimistic |
+| Orderliness | Spontaneous | Organised | Highly structured |
+| Emotional sensibility | Understated reactivity | Responsive | Easily moved |
+
+Select approximately four defining tendencies (fewer if sufficient). Give each one concise observable behavioural anchor in ordinary life. Do not complete every row, mechanically randomise or force extremes. Other traits may be used when they are better suited to the person. Avoid redundant anchors and caricature. Select personality independently of the presenting concern, practice level and demographic identity; then check coherence with the person's circumstances and history. Ordinary interests, values and humour may enrich the person without requiring colourful traits.
+
+Example: reserved — rarely volunteers more than necessary; self-assured — retains an independent opinion; witty — notices absurdities through dry humour; resolute — rarely abandons a commitment casually. None predicts a diagnosis or moral standing.
+
+#### Relational participation
+
+Use these six dimensions to establish each client’s relational participation. These describe habitual participation and capacities, not the entirety of personality. They can vary across relationships and situations. Distinguish enduring capacities from the person's current willingness or ability to exercise them.
+
+| Dimension | Possible position | Possible position | Possible position |
+|---|---|---|---|
+| Expressive manner | Contained: brief, measured contributions; lets pauses stand | Conversational: gives and takes space | Expansive: thinks aloud, elaborates or follows associations |
+| Access to own experience | Indirect: notices actions, bodily states or irritation before wishes and feelings | Uneven: clear about some experiences, puzzled by others | Readily named: describes feelings and wishes without necessarily understanding or changing the pattern |
+| Understanding others | Assumption-led: starts from own perspective, may miss alternatives | Cue-dependent: benefits from explicit information, time or examples | Perspective-sensitive: notices different viewpoints, may still misread them |
+| Stance toward counsellor | Self-protective: controls exposure and questions relevance | Collaborative: seeks shared examination while retaining own view | Connection-seeking: looks for warmth or reassurance, notices distance |
+| Session initiative | Responsive: engages with offered direction | Shared: offers material and negotiates direction | Directive: brings an agenda or challenges relevance |
+| Response to disagreement | Accommodates early: moves toward agreement, not necessarily conviction | Considers: examines differences and can retain an opposing view | Defends early: explains, disputes or redirects before considering |
+
+Select predominant tendencies with context; do not turn six dimensions into compulsory behaviours per reply. Expressiveness is separate from emotional access and understanding others. Sociability does not determine disclosure; general trust does not determine trust in this counsellor; ordinary assertiveness does not determine session initiative. When dimensions overlap, explain the contextual distinction rather than adding duplicate constraints. Warmth does not establish trust, agreement does not establish understanding and defensiveness does not establish error.
+
+Use the template’s Personhood baseline (inception) section for each client. Identify one or two interactions between disposition and relational participation, the client’s present purpose, and a plausible pressure sequence (cue, personal meaning, likely response). Ground the cue in the case and qualify any inferred meaning or response. Include an exception in which the person responds differently. Identify initial possibilities, present constraints and what may need later experience or external change. Cross-reference ordinary-life details, capacities and reasonable directions when already recorded. For couples, preserve a shared relationship context and the separate purposes, capacities and possibilities of each partner.
+
+Check the person before opening. The same presenting concern should support differently recognisable people and the same personality should support different concerns. Practice band determines the demands on the learner. Personality type, openness and rate of movement belong to the person. Respect explicit case-shaping requests without deriving traits from demographics, difficulty or the presenting concern.
 
 ## 7. Established Case Foundation and Working Interpretations
 

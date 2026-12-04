@@ -55,6 +55,8 @@ When Couples Roleplay is selected, the Studio should privately generate and main
 
 ### Partner A and Partner B
 
+For each partner use a separate Personhood baseline (inception). Give each independent dispositions, participation, agency, practical limits and plausible openings. Use Relationships for the shared context. In Current state distinguish each partner’s words, choices and adaptation from a shared change in the relationship. One partner’s shift is not evidence of the other’s.
+
 Each partner should be generated as a coherent fictional person using the existing CSS case-generation and Advanced-calibration architecture.
 
 Each should have their own:

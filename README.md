@@ -56,10 +56,10 @@ The two Studios offer fictional educational practice. They do not assess profess
 
 Elderwell experiences are provided as **skills**: packages of instructions and supporting resources that a compatible AI host uses to guide an encounter. You use your own AI account; available features depend on the host and its tools.
 
-**Current availability:** Installing and uploading Elderwell skills in ChatGPT requires an eligible **paid ChatGPT account** with skill access. Availability can vary by plan and workspace settings. Elderwell skills have been tested in ChatGPT, but **have not yet been tested on other AI platforms**.
+**Current availability:** Installing Elderwell skills requires a **ChatGPT account with Skills access**. Availability varies by account, workspace and product surface. See [OpenAI's Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). Elderwell skills have been tested in ChatGPT, but **have not yet been tested on other AI platforms**.
 
 1. **Choose an experience.** Pick the Elderwell skill you would like to explore.
-2. **Download that skill's ZIP file.** Once the individual packages are published, use its download link. You do **not** need to extract or unzip the file.
+2. **Download that skill's ZIP file.** Open [GitHub Releases](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases) and choose the individual skill ZIP under Assets. Leave the ZIP intact.
 3. **Install it through ChatGPT Work.** Start a new Work conversation, attach the ZIP, and ask ChatGPT to review and install the skill with its supporting resources. Follow any approval steps and confirm that installation succeeded. See the [step-by-step installation guide](docs/using-the-skills.md).
 4. **Call up the skill and begin.** In ChatGPT, type `@` and select the installed Elderwell skill by name from the suggestions, or ask for it by name. A simple invitation is enough.
 
@@ -70,8 +70,6 @@ For example:
 - “@elderwell-counselling-skills-studio. Begin a fictional Beginner individual case, general counselling process.”
 
 You are welcome to inspect the source before installing. You can also ask your AI host to review a package and explain what it contains; an AI review can help you understand it but cannot guarantee safety or successful installation.
-
-*Individual skill ZIP downloads are planned but are not yet publicly released. For internal testing, the seven individual ZIPs are available inside the successful GitHub Actions build artifact; extract the outer artifact ZIP only, then upload the selected skill ZIP without extracting it. See the [installation guide](docs/using-the-skills.md). Installation capabilities and confirmation depend on your ChatGPT account and workspace.*
 
 ## What should I expect?
 

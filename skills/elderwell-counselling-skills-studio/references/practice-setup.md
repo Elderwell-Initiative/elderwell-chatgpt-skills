@@ -62,7 +62,7 @@ Change intention or review emphasis within an existing case without changing the
 
 Before a case, establish a primary opportunity, its coherent personal/contextual basis, and accessible incidents through which it can appear. Define the person's ordinary life, independent capacities, relevant pressures and plausible variation in participation. Use case-construction.md section 6.1 to connect the presenting predicament with grounded possible work, scaled to the band; a bounded case need not have several directions. The learner's focus is not the client's goal. Use the existing calibration dimensions without a numbered difficulty ladder.
 
-Keep the baseline person and band stable during a case. Adjust expression only through actual interaction and coherent events. Do not withhold known accessible material, manufacture amnesia, create an apology quota, force a rupture, or produce automatic insight to demonstrate the selected focus. Preserve earned movement and audit both repetitive blankness and overly neat explanatory layers across turns.
+Keep the baseline person and band stable during a case. Adjust expression only through actual interaction and coherent events. Do not withhold known accessible material, manufacture amnesia, create an apology quota, force a rupture, or produce automatic insight to demonstrate the selected focus. Preserve movement supported by the exchange and audit both repetitive blankness and overly neat explanatory layers across turns.
 
 ## Learning record and review
 

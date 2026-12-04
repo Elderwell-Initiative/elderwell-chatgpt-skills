@@ -129,6 +129,8 @@ Do not provide model therapist lines, scripts, or a single correct response.
 
 ### 6. Likely Effect on Rapport, Alliance, Ownership, and Depth
 
+Describe any observed movement using the client’s established manner, capacities, agency and circumstances. Qualify what the dialogue supports and what remains inference. If portrayal drift or under-delivery could change the finding, identify it as a limitation of the Studio and adjust confidence without charging it to the learner.
+
 Explain how the learner’s process probably affected:
 
 - trust
