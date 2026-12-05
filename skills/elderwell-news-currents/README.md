@@ -1,5 +1,7 @@
 # News Currents
 
+**[Download this skill ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-news-currents.zip)** · [View all skill ZIPs on GitHub](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest)
+
 **What if the news helped you understand the world, rather than simply keep up with it?**
 
 Every day brings another rush of headlines. A political announcement, a scientific discovery, a shift in the economy, a conflict somewhere in the world. Some stories dominate for a day and disappear. Others quietly reshape how we live. How do you tell the difference—and find the time to understand what really matters?

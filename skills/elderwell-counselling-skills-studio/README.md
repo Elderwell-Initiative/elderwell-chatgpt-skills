@@ -1,5 +1,7 @@
 # Counselling Skills Studio
 
+**[Download this skill ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-counselling-skills-studio.zip)** · [View all skill ZIPs on GitHub](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest)
+
 **Practise your counselling skills with complex, responsive fictional clients.**
 
 Developing counselling skills requires more than studying theory. Students need opportunities to practise listening, questioning, responding and exercising professional judgement. Yet opportunities to develop these skills through realistic practice can be limited, particularly before working with real clients.

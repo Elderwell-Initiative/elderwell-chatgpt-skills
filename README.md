@@ -2,6 +2,8 @@
 
 **AI in service of reasoning, care and judgement.**
 
+**[View all skill ZIPs on GitHub](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest)** · [Installation guide](docs/using-the-skills.md)
+
 The Elderwell Initiative creates rich, thoughtful and interactive AI experiences inspired by curiosity, discovery and personal development. Imagine having the world's great thinkers to explore a question with, a thoughtful companion to challenge your ideas, or a place to practise skills and decisions in a fictional setting where you can learn through experience.
 
 These are experiences to engage with, not simply questions to be answered. Conversations can unfold into unexpected discoveries, familiar ideas can be challenged, and new perspectives can emerge through thoughtful questioning and deeper reasoning. You bring your curiosity, doubts, humour and judgement; the experience develops through your participation. There is room to explore, disagree, change direction and return to a question that still interests you.
@@ -40,15 +42,15 @@ You don't need philosophical training, technical expertise or a perfectly formed
 
 Each Elderwell experience offers something different. Find one that interests you and see where it takes you.
 
-| **Experience** | **What you might do** |
-|---|---|
-| [**Philosophical Mentor**](skills/elderwell-philosophical-mentor/) | Explore life's questions and challenges through the wisdom and ideas of humanity's great thinkers. Discover new perspectives on things that matter to you. |
-| [**Elderwell Agora**](skills/elderwell-agora/) | Put your ideas and beliefs to the test. Defend your position, encounter thoughtful challenges and discover whether your reasoning stands up to scrutiny. |
-| [**Mysteries and Dilemmas**](skills/elderwell-mysteries-and-dilemmas/) | Step inside an evolving mystery or moral dilemma. Become part of the story, investigate clues, question characters and make decisions that shape what happens next. |
-| [**Government Performance Review**](skills/elderwell-government-performance-review/) | Look beyond political promises and headlines. Examine how governments and policies are performing, who benefits, who bears the costs and what the evidence actually tells us. |
-| [**News Currents**](skills/elderwell-news-currents/) | Explore world events through a richly researched, magazine-style news experience. Discover important stories, see the wider picture and follow developments that interest you. |
-| [**Counselling Skills Studio**](skills/elderwell-counselling-skills-studio/) | Practise counselling conversations with realistic fictional clients and couples. Develop your listening, questioning and reflective skills through interactive roleplay and thoughtful feedback. |
-| [**Differential Diagnosis Studio**](skills/elderwell-differential-diagnosis-studio/) | Step into a fictional clinical case. Investigate symptoms, examine evidence, test your diagnostic reasoning and explore your decisions with educational feedback. |
+| **Experience** | **What you might do** | **Download** |
+|---|---|---|
+| [**Philosophical Mentor**](skills/elderwell-philosophical-mentor/) | Explore life's questions and challenges through the wisdom and ideas of humanity's great thinkers. Discover new perspectives on things that matter to you. | [Download ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-philosophical-mentor.zip) |
+| [**Elderwell Agora**](skills/elderwell-agora/) | Put your ideas and beliefs to the test. Defend your position, encounter thoughtful challenges and discover whether your reasoning stands up to scrutiny. | [Download ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-agora.zip) |
+| [**Mysteries and Dilemmas**](skills/elderwell-mysteries-and-dilemmas/) | Step inside an evolving mystery or moral dilemma. Become part of the story, investigate clues, question characters and make decisions that shape what happens next. | [Download ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-mysteries-and-dilemmas.zip) |
+| [**Government Performance Review**](skills/elderwell-government-performance-review/) | Look beyond political promises and headlines. Examine how governments and policies are performing, who benefits, who bears the costs and what the evidence actually tells us. | [Download ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-government-performance-review.zip) |
+| [**News Currents**](skills/elderwell-news-currents/) | Explore world events through a richly researched, magazine-style news experience. Discover important stories, see the wider picture and follow developments that interest you. | [Download ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-news-currents.zip) |
+| [**Counselling Skills Studio**](skills/elderwell-counselling-skills-studio/) | Practise counselling conversations with realistic fictional clients and couples. Develop your listening, questioning and reflective skills through interactive roleplay and thoughtful feedback. | [Download ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-counselling-skills-studio.zip) |
+| [**Differential Diagnosis Studio**](skills/elderwell-differential-diagnosis-studio/) | Step into a fictional clinical case. Investigate symptoms, examine evidence, test your diagnostic reasoning and explore your decisions with educational feedback. | [Download ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-differential-diagnosis-studio.zip) |
 
 The two Studios offer fictional educational practice. They do not assess professional competence or replace qualified human teaching, supervision or clinical care. Use invented material, not real-client or real-patient information.
 
@@ -59,7 +61,7 @@ Elderwell experiences are provided as **skills**: packages of instructions and s
 **Current availability:** Installing Elderwell skills requires a **ChatGPT account with Skills access**. Availability varies by account, workspace and product surface. See [OpenAI's Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). Elderwell skills have been tested in ChatGPT, but **have not yet been tested on other AI platforms**.
 
 1. **Choose an experience.** Pick the Elderwell skill you would like to explore.
-2. **Download that skill's ZIP file.** Open [GitHub Releases](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases) and choose the individual skill ZIP under Assets. Leave the ZIP intact.
+2. **Download that skill's ZIP file.** Use the download link beside your chosen skill above, or open the [latest release](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest) and scroll to **Assets**. Leave the ZIP intact.
 3. **Install it through ChatGPT Work.** Start a new Work conversation, attach the ZIP, and ask ChatGPT to review and install the skill with its supporting resources. Follow any approval steps and confirm that installation succeeded. See the [step-by-step installation guide](docs/using-the-skills.md).
 4. **Call up the skill and begin.** In ChatGPT, type `@` and select the installed Elderwell skill by name from the suggestions, or ask for it by name. A simple invitation is enough.
 

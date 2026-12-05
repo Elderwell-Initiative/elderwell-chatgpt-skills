@@ -1,5 +1,7 @@
 # Differential Diagnosis Studio
 
+**[Download this skill ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-differential-diagnosis-studio.zip)** · [View all skill ZIPs on GitHub](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest)
+
 **A diagnosis is a possibility. Good clinical reasoning is knowing what to do with it.**
 
 Clinical education involves more than recognising a familiar presentation or recalling the name of a condition. Learners must decide what information matters, distinguish likely explanations from serious alternatives, recognise uncertainty and revise their judgement when new evidence emerges. How can you practise that reasoning without relying on real patients?

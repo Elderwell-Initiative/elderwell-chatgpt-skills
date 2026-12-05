@@ -1,5 +1,7 @@
 # Government Performance Review
 
+**[Download this skill ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-government-performance-review.zip)** · [View all skill ZIPs on GitHub](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest)
+
 **How well is your government really performing?**
 
 Governments promote their achievements. Oppositions highlight their failures. The media brings us an endless stream of headlines, controversies and competing interpretations. Amid all the claims and counterclaims, how do we discover what's really happening?

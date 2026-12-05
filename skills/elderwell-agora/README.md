@@ -1,5 +1,7 @@
 # Elderwell Agora
 
+**[Download this skill ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-agora.zip)** · [View all skill ZIPs on GitHub](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest)
+
 **What happens when an idea you believe in meets its strongest challenge?**
 
 We all carry beliefs about what is right, fair, possible or worth protecting. Some we've thought about for years. Others we've hardly questioned. What might you discover if you brought one into a place where it could be examined, challenged—and perhaps defended more convincingly than before?

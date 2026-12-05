@@ -1,5 +1,7 @@
 # Mysteries and Dilemmas
 
+**[Download this skill ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-mysteries-and-dilemmas.zip)** · [View all skill ZIPs on GitHub](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest)
+
 **Love a good mystery? What if you were the detective?**
 
 Imagine being more than the reader of a great mystery. Imagine stepping into its world, meeting its characters, following clues and examining evidence at your own pace. Question a witness, revisit a crime scene, challenge an explanation or follow a suspicion that nobody else seems to share.

@@ -1,5 +1,7 @@
 # Philosophical Mentor
 
+**[Download this skill ZIP](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest/download/elderwell-philosophical-mentor.zip)** · [View all skill ZIPs on GitHub](https://github.com/Elderwell-Initiative/elderwell-chatgpt-skills/releases/latest)
+
 **What might humanity's great thinkers have to say about the questions in your life?**
 
 Imagine having the world's great thinkers to explore a question with. What might Socrates, Aristotle, Confucius, the Buddha or other philosophical traditions reveal about a difficult decision, a relationship, a question of fairness or what it means to live well?
