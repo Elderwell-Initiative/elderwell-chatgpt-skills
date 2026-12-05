@@ -4,7 +4,7 @@
   "files": [
     {
       "path": "skills/elderwell-agora/README.md",
-      "sha256": "54302001c5340f29e58b65648b8c8be257fea470ea9d215e851f5124073b26cf"
+      "sha256": "fcd68a7de3d07bc08880bbb01fdb7fa7218a87e42166700b4ce7a77211716f57"
     },
     {
       "path": "skills/elderwell-agora/SKILL.md",
@@ -92,7 +92,7 @@
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/README.md",
-      "sha256": "58524831dda0512b3c6aae951fd1e816d1be48722550f98a54ad11d8ce305a28"
+      "sha256": "722b53e035085a98129932d3c3235c47248b42e84f99ce8283940d022068ef37"
     },
     {
       "path": "skills/elderwell-counselling-skills-studio/SKILL.md",
@@ -260,7 +260,7 @@
     },
     {
       "path": "skills/elderwell-differential-diagnosis-studio/README.md",
-      "sha256": "dae777c45ea9c8747c173638163d9fa91bb9bac72a6e5a98ec8b5cb6bf15e73a"
+      "sha256": "0835f4154656cadc1fb1f1eb70a3e98c52ad8cf4a5eb51da849ff02001da2a91"
     },
     {
       "path": "skills/elderwell-differential-diagnosis-studio/SKILL.md",
@@ -292,7 +292,7 @@
     },
     {
       "path": "skills/elderwell-government-performance-review/README.md",
-      "sha256": "bf80aff576ed05fb9da392c3d68cb2b659d94dcc89585119301265f98445d900"
+      "sha256": "05ba1f56c65e118633a440b8acbcf275a54bb8f347df601058f96eef5f430477"
     },
     {
       "path": "skills/elderwell-government-performance-review/SKILL.md",
@@ -364,7 +364,7 @@
     },
     {
       "path": "skills/elderwell-mysteries-and-dilemmas/README.md",
-      "sha256": "e3833937380c76f52a1f7a374ee7dfe75b0d8c149259f89ebfe79fffddb10474"
+      "sha256": "0aa8de4dafc8d7eb6d5048020ad45bad88e1e7abc8bfc58996817b99af403654"
     },
     {
       "path": "skills/elderwell-mysteries-and-dilemmas/SKILL.md",
@@ -404,7 +404,7 @@
     },
     {
       "path": "skills/elderwell-news-currents/README.md",
-      "sha256": "cc37d51a9e757a2222d3d252e3ebf51e05a467ba2d9a3701c9eff2e6f83bb135"
+      "sha256": "e2d5fa7ff8c8b7bbcf74627920f7e1ed9ddfb740623699b97947da40c34068a5"
     },
     {
       "path": "skills/elderwell-news-currents/SKILL.md",
@@ -432,7 +432,7 @@
     },
     {
       "path": "skills/elderwell-philosophical-mentor/README.md",
-      "sha256": "51803d4e40ba32d074dddabb4212956ef38e5376080850d6de7244a096f869db"
+      "sha256": "08a615feef1aaee81ec33216b7ed4644ddd3f21fbda51d90987876b4a1e8aa49"
     },
     {
       "path": "skills/elderwell-philosophical-mentor/SKILL.md",
